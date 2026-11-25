@@ -1,0 +1,136 @@
+(footprint "WLCSP-6_0.8x1.3mm_P0.50mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Six-ball package based on the supplied recommended PCB land pattern")
+	(property "Reference" "REF**"
+		(at 0 -1.4 0)
+		(layer "F.SilkS")
+		(uuid "e18c7b05-b650-4f49-998d-ab49e0eccd09")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "WLCSP-6_0.8x1.3mm_P0.50mm"
+		(at 0 1.4 0)
+		(layer "F.Fab")
+		(uuid "2a068169-c17f-4780-b6c2-fbda56b959c6")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "01fcf2fc-875b-4d14-9551-dad467fc7e92")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e2b7f8c1-7285-4707-b676-6ed579a8018b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(solder_mask_margin 0.04)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center -0.53 -0.77)
+		(end -0.48 -0.77)
+		(stroke
+			(width 0.08)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "df48706e-6c66-44f6-a966-0cf8a5b8118c")
+	)
+	(fp_rect
+		(start -0.65 -0.9)
+		(end 0.65 0.9)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "70f0ed0a-98cb-4d59-b83c-8ba7b0be18f1")
+	)
+	(fp_poly
+		(pts
+			(xy -0.4 -0.45) (xy -0.2 -0.65) (xy 0.4 -0.65) (xy 0.4 0.65) (xy -0.4 0.65)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "998e78c0-1d5f-4f25-824a-4748c20c9b21")
+	)
+	(pad "1" smd circle
+		(at -0.25 -0.5)
+		(size 0.18 0.18)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4719dbac-4c78-435b-a37c-e3958bc898b5")
+	)
+	(pad "2" smd circle
+		(at 0.25 -0.5)
+		(size 0.18 0.18)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "cd443bcc-a451-4775-87c2-42006d386ade")
+	)
+	(pad "3" smd circle
+		(at -0.25 0)
+		(size 0.18 0.18)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fd488e67-bfae-4968-ba2c-6ebf7f937ff8")
+	)
+	(pad "4" smd circle
+		(at 0.25 0)
+		(size 0.18 0.18)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8799f69a-ad0e-46a7-a3cf-e257fd92a887")
+	)
+	(pad "5" smd circle
+		(at -0.25 0.5)
+		(size 0.18 0.18)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bc0bcc4c-dd5d-4b4f-b8eb-62f1af137a58")
+	)
+	(pad "6" smd circle
+		(at 0.25 0.5)
+		(size 0.18 0.18)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "03a7c9a2-a4b9-4d69-8694-04a33b0fed2b")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/Xavi/Documents/HW/Kicad/KICAD_LIBS/3D_Model/GlobalLib_ICs/WLCSP-6_0.8x1.3mm_P0.50mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
