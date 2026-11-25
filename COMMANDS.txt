@@ -1,0 +1,4 @@
+python ".\kicad_excel_to_metadata_symbols.py" `
+".\KiCad10_BOM_Component_Library_Input.xlsx" `
+".\Project_Symbols_METADATA.kicad_sym" `
+--dry-run

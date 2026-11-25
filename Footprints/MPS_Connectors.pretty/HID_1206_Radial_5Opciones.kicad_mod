@@ -1,0 +1,232 @@
+(footprint "HID_1206_Radial_5Opciones"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Six alternate radial 1206 resistor positions. Pad 7 common. Hand solder one resistor.")
+	(property "Reference" "REF**"
+		(at 0 -4.67 0)
+		(layer "F.SilkS")
+		(uuid "89293b49-0583-4f57-a189-1753df993bf7")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "HID_1206_Radial_5Opciones"
+		(at 0 4.59 0)
+		(layer "F.Fab")
+		(uuid "dcdfa37a-cdee-4b84-9908-711886ccbd03")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "90ec3546-b49e-4369-a95c-1f48f2cc3604")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c0af83c4-c840-4ef4-8aad-4b5060dfcfb2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy -0.8 0.1375) (xy -0.8 -3.0625) (xy 0.8 -3.0625) (xy 0.8 0.1375)
+		)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "1dc76df0-b010-4522-bed5-b7414124b4b6")
+	)
+	(fp_poly
+		(pts
+			(xy -0.280922 0.76157) (xy -3.052203 -0.83843) (xy -2.252203 -2.22407) (xy 0.519078 -0.62407)
+		)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "7c20d73b-d59c-47b0-b1fa-d257de0d3408")
+	)
+	(fp_poly
+		(pts
+			(xy 0.280922 -0.76157) (xy 3.052203 0.83843) (xy 2.252203 2.22407) (xy -0.519078 0.62407)
+		)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "85ea326c-89eb-44ae-bfb6-7b173e8bbae7")
+	)
+	(fp_poly
+		(pts
+			(xy 0.519078 0.62407) (xy -2.252203 2.22407) (xy -3.052203 0.83843) (xy -0.280922 -0.76157)
+		)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "b6edcc98-680b-4799-8fda-23371168ff5f")
+	)
+	(fp_poly
+		(pts
+			(xy 0.8 -0.1375) (xy 0.8 3.0625) (xy -0.8 3.0625) (xy -0.8 -0.1375)
+		)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "5690af70-9fbf-44a1-8b86-aa00d5545060")
+	)
+	(fp_rect
+		(start -3.75 -3.75)
+		(end 3.75 3.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e98fd62e-61ec-4295-8316-b5d1c8208e2e")
+	)
+	(fp_text user "S2"
+		(at -3.76 -1.81 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "4a798c1d-7268-45d8-9561-18117799bbb3")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.075)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "S3"
+		(at -3.76 2.15 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5ed7dead-7f92-4063-8492-e44c2c46484a")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.075)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "S4"
+		(at -0.34 4.02 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "cc35dabc-dee1-4c43-a9e5-27312e2ca624")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.075)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "S1"
+		(at -0.29 -3.6 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d93ba8b6-b6e4-49b7-8e83-5b305c14e4bc")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.075)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "S5"
+		(at 3.13 2.15 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "a5f90f3b-8905-4832-a3de-b5439341c3bf")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.075)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "1" smd roundrect
+		(at 0 0)
+		(size 1.125 1.75)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.222222)
+		(uuid "90d9dc3a-a5b7-4a49-993e-4efb8ac83819")
+	)
+	(pad "2" smd roundrect
+		(at 0 -2.925 90)
+		(size 1.125 1.75)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.222222)
+		(uuid "cb00b0cc-fed4-49ca-872e-358f15825e8e")
+	)
+	(pad "3" smd roundrect
+		(at -2.533124 -1.4625 150)
+		(size 1.125 1.75)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.222222)
+		(uuid "22bd305a-06dd-4ddd-a7cd-81927bdc16e3")
+	)
+	(pad "4" smd roundrect
+		(at -2.533124 1.4625 30)
+		(size 1.125 1.75)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.222222)
+		(uuid "a208645c-64f8-4ae3-b6f2-2eb92917afcc")
+	)
+	(pad "5" smd roundrect
+		(at 0 2.925 90)
+		(size 1.125 1.75)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.222222)
+		(uuid "c8781d27-26ba-44ce-831f-5418fc27a396")
+	)
+	(pad "6" smd roundrect
+		(at 2.533124 1.4625 150)
+		(size 1.125 1.75)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.222222)
+		(uuid "4484e54c-c38c-43d7-9a0c-7767c3b18553")
+	)
+	(embedded_fonts no)
+)
