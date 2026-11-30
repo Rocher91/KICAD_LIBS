@@ -1,0 +1,58 @@
+
+# ============================================================
+# KiCad 10 - Professional Hardware Project
+# ============================================================
+
+# KiCad local session and UI preferences
+*.kicad_prl
+
+# Lock files
+*.lck
+*.kicad_pro.lock
+~*.lck
+*.lock
+
+# Autosave and recovery files
+*-autosave.kicad_pcb
+*-autosave.kicad_sch
+_autosave-*
+\#auto_saved_files\#
+
+# Backup files and directories
+*-backups/
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*~
+
+# Generated caches
+fp-info-cache
+*.kicad_cache
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Python temporary files (automation scripts)
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editor temporary files
+*.swp
+*.swo
+.vscode/*.log
+
+# Keep original design files, libraries, rules and documentation
+# *.kicad_pro
+# *.kicad_sch
+# *.kicad_pcb
+# *.kicad_dru
+# sym-lib-table
+# fp-lib-table
+# *.kicad_sym
+# *.kicad_mod
+# *.step
+# *.wrl
+/.history/
