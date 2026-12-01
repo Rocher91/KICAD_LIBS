@@ -1,0 +1,54 @@
+UTILIDADES KICAD
+
+En Windows, extrae el ZIP entero y abre KiCad_Utilidades.pyw con doble clic.
+Requiere Python 3.10 o posterior con Tkinter. El instalador oficial de Python
+para Windows lo incluye con la opción «tcl/tk and IDLE». Conserva los archivos
+.py y .ps1 en la misma carpeta que el .pyw.
+
+SÍMBOLOS DESDE EXCEL
+Selecciona el .xlsx. La aplicación carga sus hojas y propone un archivo de
+salida al lado del Excel. «Vista previa» muestra los cambios sin guardar.
+«Generar biblioteca» crea la salida o completa campos vacíos de la biblioteca
+existente. Los símbolos nuevos contienen metadatos. Completa dibujo y pines
+en KiCad. Si se modifica una biblioteca, el generador guarda una copia .bak.
+
+En «Opciones avanzadas» puedes elegir una biblioteca de origen para crear
+una copia con otro nombre o pedir un informe CSV. Cuando la salida ya existe,
+su contenido se usa como punto de partida.
+
+BOM EN FORMATO MPS
+Selecciona el CSV de KiCad separado por comas y la plantilla MPS .xls o .xlsx.
+La aplicación comprueba las columnas mínimas (Reference, Quantity y Value),
+cuenta las filas y avisa si faltan DNP y NoMounted. El nombre propuesto usa
+el sufijo _MPS y añade un número si ya existe un archivo con ese nombre.
+Si necesitas elegir una hoja concreta de la plantilla, usa «Opciones avanzadas».
+
+La conversión usa el conversor MPS incluido con Microsoft Excel de escritorio
+en Windows. El proceso de PowerShell se lanza en segundo plano con su propia
+política de ejecución. Las políticas corporativas tienen prioridad. La plantilla
+se abre para lectura. Revisa el Excel de salida antes de liberar la BOM.
+
+ATAJOS Y PREFERENCIAS
+Ctrl+O abre el selector de entrada de la pestaña activa.
+Ctrl+Intro ejecuta la acción principal cuando los datos son válidos.
+Al cerrar se guardan en local la plantilla usada, la pestaña y las carpetas
+de entrada elegidas en los selectores. En Windows, las preferencias se guardan
+en %LOCALAPPDATA%\KiCad_Utilidades\preferencias.json.
+
+TABLA MANUAL
+En «Símbolos desde Excel», cambia a «Rellenar tabla». Añade filas, edítalas
+con doble clic o pega un rango de Excel. Con los encabezados, las columnas
+se asignan por nombre. Sin encabezados, se sigue el orden visible.
+En «Columnas…» puedes mostrar u ocultar campos. SymbolName es obligatorio.
+Ocultar una columna conserva sus datos para la generación. Los campos
+opcionales vacíos se omiten en la entrada manual. La tabla dura lo que
+la sesión abierta. Indica el nombre de la biblioteca y la carpeta de salida
+antes de usar «Vista previa» o «Generar biblioteca».
+
+PLANTILLAS BOM GUARDADAS
+ebom_MPS_BCN es la plantilla MPS original incluida en el ZIP.
+Usa «Importar plantilla…» para copiar otros archivos .xls o .xlsx a la
+carpeta de datos de la aplicación. Después puedes seleccionarlos por
+nombre en futuras sesiones. Las plantillas deben conservar las 16
+cabeceras del formato MPS que reconoce el conversor. La lista muestra
+también la plantilla de la versión anterior si su ruta todavía existe.

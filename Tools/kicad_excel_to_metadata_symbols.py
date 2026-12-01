@@ -9,6 +9,7 @@ Python 3.10+, solo biblioteca estandar.
 from __future__ import annotations
 import argparse
 import csv
+import json
 import re
 import shutil
 import sys
@@ -170,14 +171,15 @@ def infer_reference(row: dict) -> str:
     return 'U'  # A revisar manualmente: no implica tener pinout verificado.
 
 
-def new_symbol(name: str, fields: dict) -> str:
+def new_symbol(name: str, fields: dict, compact=False) -> str:
     default_val = fields.get('Value', '').strip() or name
     ref = fields.get('Reference', '').strip() or 'U'
     fields = dict(fields, Reference=ref, Value=default_val)
     entries = [field_text('Reference', fields['Reference'], 2.54, True),
                field_text('Value', fields['Value'], -2.54, True)]
     for idx, key in enumerate(('Footprint', 'Datasheet', 'Description', *DEFAULT_CUSTOM)):
-        entries.append(field_text(key, fields.get(key, ''), -5.08-idx*1.27))
+        if key in CORE or not compact or key in fields:
+            entries.append(field_text(key, fields.get(key, ''), -5.08-idx*1.27))
     extras = sorted(k for k in fields if k not in {*(CORE), *DEFAULT_CUSTOM})
     for idx, key in enumerate(extras, start=len(entries)):
         entries.append(field_text(key, fields[key], -5.08-idx*1.27))
@@ -209,7 +211,7 @@ def add_missing_fields(block: str, fields: dict):
     return block, additions
 
 
-def build_library(source: str, updates: dict):
+def build_library(source: str, updates: dict, compact=False):
     existing, blocks = library_symbols(source)
     updated = {}
     changes = {}
@@ -218,7 +220,7 @@ def build_library(source: str, updates: dict):
             updated[name], added = add_missing_fields(existing[name], fields)
             changes[name] = ('COMPLETED' if added else 'UNCHANGED', ','.join(added))
         else:
-            updated[name] = new_symbol(name, fields)
+            updated[name] = new_symbol(name, fields, compact=compact)
             changes[name] = ('CREATED', 'empty symbol; pins/drawing pending')
     out = source
     for a, b, item in reversed(blocks):
@@ -241,6 +243,8 @@ def load_library(path: Path):
     data = path.read_text(encoding='utf-8-sig')
     if not re.match(r'^\s*\(kicad_symbol_lib\s', data):
         raise ValueError('No es una biblioteca KiCad valida')
+    if re.search(r'^(<<<<<<< |=======\s*$|>>>>>>> )', data, re.MULTILINE):
+        raise ValueError('Resuelve los conflictos de Git en la biblioteca antes de importarla')
     library_symbols(data)
     return data
 
@@ -262,19 +266,29 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('excel', type=Path, help='Excel .xlsx de componentes')
     ap.add_argument('output', type=Path, help='Biblioteca .kicad_sym a crear/actualizar')
+    ap.add_argument('--manual', action='store_true', help='Leer filas JSON desde stdin')
     ap.add_argument('--sheet', default='Components', help='Hoja Excel (default: Components)')
     ap.add_argument('--source', type=Path, help='Biblioteca origen opcional, si la salida aun no existe')
     ap.add_argument('--dry-run', action='store_true', help='Simular sin modificar archivos')
     ap.add_argument('--report', type=Path, help='CSV de auditoria opcional')
     args = ap.parse_args()
     try:
-        if not args.excel.is_file():
+        if not args.manual and not args.excel.is_file():
             raise FileNotFoundError(f'Excel no encontrado: {args.excel}')
         if args.output.exists() and args.source and args.source.resolve() != args.output.resolve():
             print('AVISO: la biblioteca de salida ya existe; se prioriza su contenido para preservar tus dibujos')
         source = args.output if args.output.exists() else (args.source or args.output)
         data = load_library(source)
-        excel = xlsx_rows(args.excel, args.sheet)
+        if args.manual:
+            rows = json.load(sys.stdin)
+            if not isinstance(rows, list) or not rows or any(
+                not isinstance(row, dict) or any(not isinstance(value, str) for value in row.values())
+                for row in rows
+            ):
+                raise ValueError('Añade al menos una fila válida a la tabla')
+            excel = enumerate(rows, start=1)
+        else:
+            excel = xlsx_rows(args.excel, args.sheet)
         updates = {}
         for line, row in excel:
             name = row.get('SymbolName', '').strip()
@@ -287,10 +301,13 @@ def main():
             fields = {k: v for k, v in row.items() if k not in SKIP_COLUMNS}
             fields['Reference'] = infer_reference(row)
             fields['Value'] = row.get('Value', '').strip() or name
-            for key in (*CORE, *DEFAULT_CUSTOM):
-                fields.setdefault(key, '')
+            if args.manual:
+                fields = {k: v for k, v in fields.items() if v}
+            else:
+                for key in (*CORE, *DEFAULT_CUSTOM):
+                    fields.setdefault(key, '')
             updates[name] = fields
-        out, changes = build_library(data, updates)
+        out, changes = build_library(data, updates, compact=args.manual)
         for name, (status, info) in changes.items():
             print(f'{status:10} {name}  {info}')
         totals = {status: sum(s == status for s, _ in changes.values()) for status in ('CREATED', 'COMPLETED', 'UNCHANGED')}
@@ -298,9 +315,9 @@ def main():
         if args.dry_run:
             print('DRY-RUN: no se ha escrito ningun archivo')
             return 0
-        if out != data:
+        if out != data or not args.output.exists():
             if args.output.exists():
-                backup = args.output.with_name(args.output.name + '.' + datetime.now().strftime('%Y%m%d_%H%M%S') + '.bak')
+                backup = args.output.with_name(args.output.name + '.' + datetime.now().strftime('%Y%m%d_%H%M%S_%f') + '.bak')
                 shutil.copy2(args.output, backup)
                 print('BACKUP:', backup)
             atomic_write(args.output, out)
