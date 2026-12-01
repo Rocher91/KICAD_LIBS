@@ -1,0 +1,206 @@
+(footprint "Plastronics_08QN50T43020"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Plastronics 08QN50T43020 Rev C. PCB top view, origin at metal center pin. Signal pin numbering assumed, confirm by continuity. Finished hole sizes selected for slip fit.")
+	(property "Reference" "REF**"
+		(at 0 -11.1 0)
+		(layer "F.SilkS")
+		(uuid "d049d812-42a0-4eb2-90f1-06107e3d3f5a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Plastronics_08QN50T43020"
+		(at 0 11.1 0)
+		(layer "F.Fab")
+		(uuid "f63cd033-91eb-4b58-8ff9-cf09f3282621")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4df14f7f-2fe8-476f-822e-dc60163173bc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eb630c0d-4ed7-4b4b-87ab-df0054993e99")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -13.7 -10.45)
+		(end 14.25 10.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a53ae3dc-6a37-45da-a032-a3d57270d5ff")
+	)
+	(fp_rect
+		(start -13.44 -10.16)
+		(end 13.99 10.16)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "16bd686e-55ae-429d-8d8a-57efeadfef5e")
+	)
+	(fp_rect
+		(start 13.99 -10.16)
+		(end 22.88 10.16)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ea69f812-acd8-4299-b6b7-d9a5c25f78e3")
+	)
+	(fp_text user "1?"
+		(at -4.5 -1.8 0)
+		(layer "F.SilkS")
+		(uuid "a808001c-a47a-4340-9df7-6064d423c7ad")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "LID OPEN"
+		(at 18.44 0 0)
+		(layer "F.Fab")
+		(uuid "11f289e5-2a1e-4691-9901-faaa6c84f458")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -6.225 6.225)
+		(size 1.4 1.4)
+		(drill 1.4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "a766e4f0-07c2-4e8a-a6a9-812701852aaa")
+	)
+	(pad "" np_thru_hole circle
+		(at 6.225 -6.225)
+		(size 1.8 1.8)
+		(drill 1.8)
+		(layers "*.Cu" "*.Mask")
+		(uuid "425cd89f-735b-4142-b1dc-882832c0b1d5")
+	)
+	(pad "1" thru_hole rect
+		(at -3.53 -0.75)
+		(size 0.72 0.72)
+		(drill 0.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e8c83d22-cda8-46bc-bddd-f1bb8071174c")
+	)
+	(pad "2" thru_hole circle
+		(at -2.01 -0.25)
+		(size 0.72 0.72)
+		(drill 0.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f0128fb4-86e5-4183-b270-4273b2bb4cb9")
+	)
+	(pad "3" thru_hole circle
+		(at -3.53 0.25)
+		(size 0.72 0.72)
+		(drill 0.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0ed6a960-5474-4190-b2cf-9dc167e4b428")
+	)
+	(pad "4" thru_hole circle
+		(at -2.01 0.75)
+		(size 0.72 0.72)
+		(drill 0.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3c47c467-53b6-4d5e-ad2a-8ced38bcb785")
+	)
+	(pad "5" thru_hole circle
+		(at 3.53 0.75)
+		(size 0.72 0.72)
+		(drill 0.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6feb54f2-990a-4b32-a832-a50fc89db8a1")
+	)
+	(pad "6" thru_hole circle
+		(at 2.01 0.25)
+		(size 0.72 0.72)
+		(drill 0.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b083210d-47db-4885-a062-5541e62cc260")
+	)
+	(pad "7" thru_hole circle
+		(at 3.53 -0.25)
+		(size 0.72 0.72)
+		(drill 0.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9e42606f-1dad-445b-821d-6f1b3b8392e5")
+	)
+	(pad "8" thru_hole circle
+		(at 2.01 -0.75)
+		(size 0.72 0.72)
+		(drill 0.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "34843cf3-8675-4c22-b527-16641ce91e20")
+	)
+	(pad "GP" thru_hole circle
+		(at 0 0)
+		(size 1.15 1.15)
+		(drill 0.65)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c18f4583-29df-4e7f-89fd-790204d8ade7")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/xavier.rocher/Documents/Projects/HW/KICAD_LIBS/3D_Model/GlobalLib_Connectors/Plastronics_08QN50T43020.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
