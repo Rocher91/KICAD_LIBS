@@ -7,7 +7,7 @@
 	(property "Reference" "REF**"
 		(at 0 -1.4 0)
 		(layer "F.SilkS")
-		(uuid "7c2f346b-432c-40da-a3c6-aade48767515")
+		(uuid "025242cf-827a-4721-8cce-ff15d1c693b4")
 		(effects
 			(font
 				(size 0.65 0.65)
@@ -18,7 +18,7 @@
 	(property "Value" "WLCSP-6_0.8x1.3mm_P0.50mm"
 		(at 0 1.4 0)
 		(layer "F.Fab")
-		(uuid "0b8118a4-f80d-4a68-9ecb-834354d4ab79")
+		(uuid "62b923d4-0b54-4f4b-bf08-6a1826c3874c")
 		(effects
 			(font
 				(size 0.65 0.65)
@@ -30,7 +30,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "0aa51153-53f3-4d1e-87b3-624d22a50a0b")
+		(uuid "2cfa7903-087b-4ac4-b62b-b75a697084ee")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41,7 +41,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "35502226-8ead-4d18-98d5-5a8e2d3b41dd")
+		(uuid "83373d07-6b67-4ee7-9f13-4f23a9e5d0d3")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -60,7 +60,7 @@
 		)
 		(fill yes)
 		(layer "F.SilkS")
-		(uuid "fae1ab00-a790-4204-a949-db5b09a31489")
+		(uuid "0bbbfe80-ccd4-44b7-9ba7-a844ea2d1ab1")
 	)
 	(fp_rect
 		(start -0.65 -0.9)
@@ -71,7 +71,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "46bf2462-63d3-4cb7-80a3-bb93b5c9e32f")
+		(uuid "aef57f60-d0bc-4761-ab5f-711127f043be")
 	)
 	(fp_poly
 		(pts
@@ -83,46 +83,46 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "f0427e82-d74a-4bbc-ac73-693c456a3ac8")
+		(uuid "97aa204d-f2b4-4a21-9741-39e38b1b24d5")
 	)
 	(pad "1" smd circle
 		(at -0.25 -0.5)
 		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "1b82f361-4f5f-4f59-a7cc-f27ac86ad458")
+		(uuid "0b03b11e-325d-411c-8886-d10f3d3f10ad")
 	)
 	(pad "2" smd circle
 		(at 0.25 -0.5)
 		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "d0ddc968-272a-4e1a-afc1-a30dba79e1b4")
+		(uuid "986ef97a-3178-46e4-8959-1640ce7075d1")
 	)
 	(pad "3" smd circle
 		(at -0.25 0)
 		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "93b1ff88-2c6a-48dd-aee0-3a425cc7a8b6")
+		(uuid "9762187f-4844-4a22-b402-ce7bb5a2da78")
 	)
 	(pad "4" smd circle
 		(at 0.25 0)
 		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "810df918-fb16-4090-a265-43789242ae37")
+		(uuid "5801d6e0-bf3e-4b5e-ac87-d3437a41814b")
 	)
 	(pad "5" smd circle
 		(at -0.25 0.5)
 		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "a881df08-4fe4-4aa8-b722-2d9529190713")
+		(uuid "70b788ea-bb7d-4ea2-8631-8e423a34174f")
 	)
 	(pad "6" smd circle
 		(at 0.25 0.5)
 		(size 0.18 0.18)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "a97f34db-dc96-4df7-ac93-7f91c18f0b93")
+		(uuid "509db021-f893-49c1-89c9-51777aabfe1d")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/xavier.rocher/Documents/Projects/HW/KICAD_LIBS/3D_Model/GlobalLib_ICs/WLCSP-6_0.8x1.3mm_P0.50mm.step"
+	(model "${MPS_KICAD_LIBS}/3D_Model/GlobalLib_ICs/WLCSP-6_0.8x1.3mm_P0.50mm.step"
 		(offset
 			(xyz 0 0 0)
 		)

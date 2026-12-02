@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 0 -2.54 0)
 		(layer "F.SilkS")
-		(uuid "8a27f4be-5475-441b-bae8-7b93fa59d733")
+		(uuid "63d7d3e5-b28d-42c3-b90b-3abecbc76bb1")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 	(property "Value" "SW_Slide-03_Wuerth-WS-SLTV_10x2.5x6.4_P2.54mm"
 		(at 0 3.81 0)
 		(layer "F.Fab")
-		(uuid "0e41433a-6cf2-4c73-9eca-e6abbdca9893")
+		(uuid "0261a573-f556-4ef7-98aa-bfc2a3fb5641")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "171feb30-6675-4603-b036-254ce16db1e6")
+		(uuid "41c9afcc-39d8-4a9c-81ba-37f00ff166a6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "92bc37c6-f830-4ddc-af94-f199ec5bcd6e")
+		(uuid "04ec3838-e77d-4c8e-b428-a4f8f9036d25")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -64,7 +64,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "e291fdac-489c-4649-acf3-8595b6b4d4de")
+		(uuid "f01e575a-2075-4516-b59a-cd103607dd5e")
 	)
 	(fp_rect
 		(start -5.25 -1.5)
@@ -75,7 +75,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "f05790f0-f1ec-425f-bde6-dbadfb043d9c")
+		(uuid "efc1f292-f282-49e9-82f3-0323f8d3ff88")
 	)
 	(fp_rect
 		(start -5 -1.25)
@@ -86,12 +86,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "b5725d21-fc0c-46bf-89fe-698cd6ee9aa6")
+		(uuid "cb5cfaf7-cdea-4731-9532-83d96c2f4f94")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 2.54 0)
 		(layer "F.Fab")
-		(uuid "07a8007c-f402-4332-8ead-ce557a141a83")
+		(uuid "f8513a13-68d4-4b21-8a00-8b754f741308")
 		(effects
 			(font
 				(size 1 1)
@@ -105,7 +105,7 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "ba7625b1-1b48-4bc6-8924-10d3b32d7d6e")
+		(uuid "9da087a5-d5af-416a-9f5f-4fc7cb9eb116")
 	)
 	(pad "2" thru_hole circle
 		(at -2.54 0)
@@ -113,7 +113,7 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "121b4c21-d2f6-40a2-8297-72fdcd669c1b")
+		(uuid "cc3da01c-9320-4902-be09-810d2ba6ac26")
 	)
 	(pad "3" thru_hole circle
 		(at 2.54 0)
@@ -121,10 +121,10 @@
 		(drill 0.8)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "86012d33-94bd-42bc-a124-7c2ff47f3e74")
+		(uuid "6530f939-7d0f-479d-a29e-174637e56f36")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/xavier.rocher/Documents/Projects/HW/KICAD_LIBS/3D_Model/GlobalLib_Switch/450301014042+(rev1).stp"
+	(model "${MPS_KICAD_LIBS}/3D_Model/GlobalLib_Switch/450301014042+(rev1).stp"
 		(offset
 			(xyz 0 0 0)
 		)
