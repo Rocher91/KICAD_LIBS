@@ -1,0 +1,158 @@
+(footprint "SOT-23F_Toshiba_2-3Z1S"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Toshiba SOT-23F (2-3Z1S), manufacturer reference land pattern, 0.80 x 0.90 mm pads")
+	(tags "SOT-23F 2-3Z1S Toshiba SSM3K341R")
+	(property "Reference" "REF**"
+		(at 0 -2.55 0)
+		(layer "F.SilkS")
+		(uuid "5822adb0-67c1-4ee6-ac00-db1be4688e2f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SOT-23F_Toshiba_2-3Z1S"
+		(at 0 2.55 0)
+		(layer "F.Fab")
+		(uuid "dcb324a8-b29f-47c8-9de4-38d2f0798ca9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "44ba812e-0b09-45d7-949e-b0a697228518")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "593791e3-cee2-4643-9616-379119951d0d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.6 -1.02)
+		(end -1.6 0.35)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "349820d2-b731-431b-bb1d-e781aa3b6474")
+	)
+	(fp_line
+		(start -1.6 -1.02)
+		(end -0.7 -1.02)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2cdd8ee9-d05f-45c7-a304-a1b0869cc6bf")
+	)
+	(fp_line
+		(start 0.7 -1.02)
+		(end 1.6 -1.02)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a845dd37-e5a4-4b36-a82d-09d10f5bea24")
+	)
+	(fp_line
+		(start 1.6 -1.02)
+		(end 1.6 0.35)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "82d66717-3f0e-4b2b-95aa-38c44538e4e4")
+	)
+	(fp_circle
+		(center -1.6 1.32)
+		(end -1.52 1.32)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "4434cf45-8880-48fb-9f5a-9e972723ecef")
+	)
+	(fp_rect
+		(start -1.85 -1.75)
+		(end 1.85 1.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "0e327ea0-0278-4da5-ad63-b844887a1979")
+	)
+	(fp_poly
+		(pts
+			(xy -1.45 -0.9) (xy 1.45 -0.9) (xy 1.45 0.9) (xy -1.05 0.9) (xy -1.45 0.5)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7e136d86-9d77-470e-a8f1-15861b513462")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "47fc4be3-8a89-44be-a672-36f85b88f83d")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.95 1.05)
+		(size 0.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1885f9b4-6439-4dbd-a7c5-1a21719d554e")
+	)
+	(pad "2" smd rect
+		(at 0.95 1.05)
+		(size 0.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c70c24ca-c175-4ad6-850a-38033f0881a8")
+	)
+	(pad "3" smd rect
+		(at 0 -1.05)
+		(size 0.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1545ca86-4d2f-4b77-83b1-9301f873d162")
+	)
+	(embedded_fonts no)
+)
