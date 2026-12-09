@@ -1,0 +1,171 @@
+(footprint "Traco_TSR_0.5SM_SMD-10_P2.54mm_6625"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Traco Power TSR 0.5SM recommended solder pad layout; 15.3 x 9.6 mm body")
+	(tags "TRACO TSR 0.5-2433SM buck converter")
+	(property "Reference" "REF**"
+		(at 0 -7.9 0)
+		(layer "F.SilkS")
+		(uuid "099ffa29-c082-4621-b918-95dc0fa761fe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Traco_TSR_0.5SM_SMD-10_P2.54mm"
+		(at 0 7.9 0)
+		(layer "F.Fab")
+		(uuid "52c27ff9-fc0a-4192-9350-0b7c0d790845")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "78b16715-342f-43ce-a608-8e41edf5627c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cbb7e23e-afe9-478c-834d-d803efc0d083")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -7.8 -4.55)
+		(end 7.8 4.55)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "f927c480-7d6f-4c8b-8412-d51b259e07aa")
+	)
+	(fp_circle
+		(center -6.2 5.85)
+		(end -6.08 5.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "73d7e710-8f53-49e9-8b8d-bbdb0d8cd568")
+	)
+	(fp_rect
+		(start -8.2 -7.4)
+		(end 8.2 7.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "6d6d5d81-1451-4cef-b6b8-bde4417ce695")
+	)
+	(fp_poly
+		(pts
+			(xy -7.65 -4.8) (xy 7.65 -4.8) (xy 7.65 4.8) (xy -6.65 4.8) (xy -7.65 3.8)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7c559dca-6910-4957-b41c-3c42f8d9b4cd")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "535f2caf-6610-4c60-a801-41a098161e6d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -5.08 5.85)
+		(size 1.2 2.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0106b529-1d68-44a0-a73f-615de96a929a")
+	)
+	(pad "2" smd rect
+		(at -2.54 5.85)
+		(size 1.2 2.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9d72607c-d9be-4736-af76-3c1fa15ce80e")
+	)
+	(pad "3" smd rect
+		(at 0 5.85)
+		(size 1.2 2.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "79f74baf-c263-48de-94ff-ecb989342a43")
+	)
+	(pad "4" smd rect
+		(at 2.54 5.85)
+		(size 1.2 2.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "de0be7b4-c1bc-481e-b0de-474c45febbd7")
+	)
+	(pad "5" smd rect
+		(at 5.08 5.85)
+		(size 1.2 2.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1e420fe9-4311-4d03-ac12-de79be0ab0eb")
+	)
+	(pad "6" smd rect
+		(at 5.08 -5.85)
+		(size 1.2 2.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "da3366c2-517b-486f-8c5b-f9a25db10d21")
+	)
+	(pad "7" smd rect
+		(at 2.54 -5.85)
+		(size 1.2 2.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "18566f0b-e60d-42cc-ba33-767cd9a77c56")
+	)
+	(pad "8" smd rect
+		(at 0 -5.85)
+		(size 1.2 2.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3ff7b243-ec5c-4dc0-8409-19e51856d54d")
+	)
+	(pad "9" smd rect
+		(at -2.54 -5.85)
+		(size 1.2 2.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1abb454b-bb68-41e7-b5df-0d95b9ee5197")
+	)
+	(pad "10" smd rect
+		(at -5.08 -5.85)
+		(size 1.2 2.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d9b08bd4-4902-425d-96e5-5ddf0bf51ec3")
+	)
+	(embedded_fonts no)
+)
