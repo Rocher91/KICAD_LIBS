@@ -1,0 +1,187 @@
+(footprint "CUI_DRQ10-S_SIP-6"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "CUI DRQ10-S SIP-6 isolated converter; 22.0 x 9.5 mm; see datasheet page 4; pin numbers mirrored from bottom view for top-view PCB layout")
+	(tags "CUI DRQ10 SIP isolated DC DC")
+	(property "Reference" "REF**"
+		(at 0 -7.1 0)
+		(layer "F.SilkS")
+		(uuid "80b3b939-1f8b-4d19-8b80-6a1645244056")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CUI_DRQ10-S_SIP-6"
+		(at 0 7.1 0)
+		(layer "F.Fab")
+		(uuid "8e8977b2-ef56-4e67-95c5-9efd310be170")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c22a6a82-8d82-4a86-9f05-addbd83fc4cb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9bd4ddfc-ea0e-4a7c-ba49-108f30e0529f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -11 -3.6)
+		(end -11 6.1)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ac473e2d-2cb7-4784-94f1-d10c3017552f")
+	)
+	(fp_line
+		(start -11 -3.6)
+		(end 11 -3.6)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a5501893-72dd-4b99-b9dd-1c42da1d1ad7")
+	)
+	(fp_line
+		(start -11 6.1)
+		(end 11 6.1)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "677fba4e-4897-42c6-bc4c-ef14322ab9c4")
+	)
+	(fp_line
+		(start 11 6.1)
+		(end 11 -3.6)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ab3ab1a4-1f02-44b0-80a3-0b8f883d7b3f")
+	)
+	(fp_circle
+		(center 8.9 -2)
+		(end 9.25 -2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "ff10d737-43ee-4f2b-a2cd-6d4897314ae6")
+	)
+	(fp_rect
+		(start -11.5 -4.1)
+		(end 11.5 6.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "b91f850a-70fb-4e80-a36c-e1950623233d")
+	)
+	(fp_rect
+		(start -11 -3.5)
+		(end 11 6)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "1f9a74a8-7cc6-4f53-94f1-8d5b4308aed8")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 1 0)
+		(layer "F.Fab")
+		(uuid "0aaa1aa0-dcc9-4d62-8085-ede1ab82d886")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 8.9 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7d568822-3d22-4448-ae14-f5f3df472af4")
+	)
+	(pad "2" thru_hole circle
+		(at 6.4 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "aa3a3d3c-a55b-4f61-bc86-316f2e518000")
+	)
+	(pad "3" thru_hole circle
+		(at 3.9 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0ad11f6f-c8db-4cc1-ad0d-0a7f0e462045")
+	)
+	(pad "6" thru_hole circle
+		(at -3.9 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d1c4a00d-a9bb-4b50-a47c-577e207056ed")
+	)
+	(pad "7" thru_hole circle
+		(at -6.4 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a53d7357-8a27-4270-8fb6-ae522b86a91a")
+	)
+	(pad "8" thru_hole circle
+		(at -8.9 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "912a4b07-9c5e-48b7-9c21-cf3f191f94a9")
+	)
+	(embedded_fonts no)
+)
