@@ -1,0 +1,212 @@
+(footprint "IL_SIP-4_P2.54mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "XP Power IL series SIP4 isolated DC/DC, 11.68 x 7.50 mm max, pin pitch 2.54 mm. Pin IDs interpreted from bottom view in XP Power drawing.")
+	(tags "XP Power IL SIP4 isolated DC-DC")
+	(property "Reference" "REF**"
+		(at 0 -7.4 0)
+		(layer "F.SilkS")
+		(uuid "a7e1e4d4-0726-406e-bca1-226dd172b3d2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "IL_SIP-4_P2.54mm"
+		(at 0 3 0)
+		(layer "F.Fab")
+		(uuid "c2ae60f6-5f54-4b90-bc52-679e126d67af")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6d7d8524-14c5-4cbe-b6ec-2ab35d846711")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d590c77f-d922-40fe-ba81-3bce3847b9c0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.84 -5.47)
+		(end -5.84 -1.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a4668db2-3ceb-4cbb-9c37-5461f498d35f")
+	)
+	(fp_line
+		(start -5.84 -5.47)
+		(end 5.84 -5.47)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2ddacbf2-7b46-48a0-983d-f63fd6f161a3")
+	)
+	(fp_line
+		(start 5.84 -5.47)
+		(end 5.84 -1.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "94fae44c-731f-4c14-bb21-c77b875899e6")
+	)
+	(fp_circle
+		(center -4.8 -4.6)
+		(end -4.42 -4.6)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "3801062d-934a-43aa-8464-3ff6e6009c71")
+	)
+	(fp_rect
+		(start -6.35 -6)
+		(end 6.35 2.55)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2807d8bf-a074-456c-9ff0-35acbb3f9a8b")
+	)
+	(fp_line
+		(start -5.84 -5.47)
+		(end 5.84 -5.47)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "d8ef3c38-eb04-4c9e-851b-d549c2eb53a3")
+	)
+	(fp_line
+		(start -5.84 2.03)
+		(end -5.84 -5.47)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "381421c7-79d5-4895-8035-6e1557b9e309")
+	)
+	(fp_line
+		(start 5.84 -5.47)
+		(end 5.84 2.03)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "fd9b7ccc-3822-4c08-8321-cf09f23555f5")
+	)
+	(fp_line
+		(start 5.84 2.03)
+		(end -5.84 2.03)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "7d280b6c-4204-47c9-ba6a-d3e28a46287a")
+	)
+	(fp_text user "PIN 1 -VIN"
+		(at 0 3.95 0)
+		(layer "Cmts.User")
+		(uuid "8268196d-f2f5-4aa4-b462-d974b7a7c831")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -3 0)
+		(layer "F.Fab")
+		(uuid "941043d2-2e1f-4343-bdc7-50a3d1037902")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -3.81 0)
+		(size 1.55 1.55)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1fc19288-33e9-40be-9542-da0fe6fbd26c")
+	)
+	(pad "2" thru_hole circle
+		(at -1.27 0)
+		(size 1.55 1.55)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d8db790c-d4a6-4c67-be4b-cd90a627a8ea")
+	)
+	(pad "3" thru_hole circle
+		(at 1.27 0)
+		(size 1.55 1.55)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9e66473f-f147-4a1e-9052-263ff642cf38")
+	)
+	(pad "4" thru_hole circle
+		(at 3.81 0)
+		(size 1.55 1.55)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "04ae023f-b23a-4489-9fe7-ffbd84a4d584")
+	)
+	(embedded_fonts no)
+	(model "${MPS_KICAD_LIBS}/3D_Model/GlobalLib_ICs/il2405s.stp"
+		(offset
+			(xyz 6 -2 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -180)
+		)
+	)
+)

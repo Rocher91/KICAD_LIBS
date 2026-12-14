@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 0 -2.55 0)
 		(layer "F.SilkS")
-		(uuid "5822adb0-67c1-4ee6-ac00-db1be4688e2f")
+		(uuid "71b6f1d5-525e-4f17-bacf-ce80ff398458")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 	(property "Value" "SOT-23F_Toshiba_2-3Z1S"
 		(at 0 2.55 0)
 		(layer "F.Fab")
-		(uuid "dcb324a8-b29f-47c8-9de4-38d2f0798ca9")
+		(uuid "f62d2807-6d67-4370-80c7-360f8f3dcbb6")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "44ba812e-0b09-45d7-949e-b0a697228518")
+		(uuid "c4288613-a9ec-4b41-b6c7-7fa5e7a2c283")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +42,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "593791e3-cee2-4643-9616-379119951d0d")
+		(uuid "bbe162aa-4db6-41ed-b0c3-1b20c6d781a2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -59,7 +59,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "349820d2-b731-431b-bb1d-e781aa3b6474")
+		(uuid "001589aa-7f19-4412-a822-1baf389f15b7")
 	)
 	(fp_line
 		(start -1.6 -1.02)
@@ -69,7 +69,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "2cdd8ee9-d05f-45c7-a304-a1b0869cc6bf")
+		(uuid "b18e14f5-6be0-47c6-99e0-46674c6c56f1")
 	)
 	(fp_line
 		(start 0.7 -1.02)
@@ -79,7 +79,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "a845dd37-e5a4-4b36-a82d-09d10f5bea24")
+		(uuid "742cba8e-7521-481b-971c-0dcd43170d19")
 	)
 	(fp_line
 		(start 1.6 -1.02)
@@ -89,7 +89,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "82d66717-3f0e-4b2b-95aa-38c44538e4e4")
+		(uuid "fe1eeb13-5cbf-4f9d-82f4-2eb7d38549dd")
 	)
 	(fp_circle
 		(center -1.6 1.32)
@@ -100,7 +100,7 @@
 		)
 		(fill yes)
 		(layer "F.SilkS")
-		(uuid "4434cf45-8880-48fb-9f5a-9e972723ecef")
+		(uuid "b1f317d2-665c-4f2d-a5f2-19d1f850ebb8")
 	)
 	(fp_rect
 		(start -1.85 -1.75)
@@ -111,7 +111,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "0e327ea0-0278-4da5-ad63-b844887a1979")
+		(uuid "b933920a-9ad5-4e02-b403-cf149f5fbf49")
 	)
 	(fp_poly
 		(pts
@@ -123,12 +123,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "7e136d86-9d77-470e-a8f1-15861b513462")
+		(uuid "1a7974af-fdff-46f9-a60a-ec40d6a4159f")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "47fc4be3-8a89-44be-a672-36f85b88f83d")
+		(uuid "239e2ba2-4470-48cf-b08a-e08be7ea7d56")
 		(effects
 			(font
 				(size 0.65 0.65)
@@ -140,19 +140,30 @@
 		(at -0.95 1.05)
 		(size 0.8 0.9)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "1885f9b4-6439-4dbd-a7c5-1a21719d554e")
+		(uuid "55096b30-fe94-4b8c-9673-fab4fbd55ae8")
 	)
 	(pad "2" smd rect
 		(at 0.95 1.05)
 		(size 0.8 0.9)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "c70c24ca-c175-4ad6-850a-38033f0881a8")
+		(uuid "29845b5c-14e3-4f0f-8d8d-e1c1cd26e879")
 	)
 	(pad "3" smd rect
 		(at 0 -1.05)
 		(size 0.8 0.9)
 		(layers "F.Cu" "F.Mask" "F.Paste")
-		(uuid "1545ca86-4d2f-4b77-83b1-9301f873d162")
+		(uuid "e4a6a673-c975-4f72-aade-acd91d337439")
 	)
 	(embedded_fonts no)
+	(model "${MPS_KICAD_LIBS}/3D_Model/GlobalLib_Semiconductors/SSM3K341R,LF.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -90)
+		)
+	)
 )

@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at -2.36 -5.91 0)
 		(layer "F.SilkS")
-		(uuid "a58000f2-cac4-497b-a22f-8fd42f9578e8")
+		(uuid "ff977afe-d739-43f7-8bf2-ba7fd6f28016")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 	(property "Value" "Converter_DCDC_TRACO_TSR2-24xxN_TSR2-24xxxN_THT"
 		(at -2.36 10.99 0)
 		(layer "F.Fab")
-		(uuid "bdd4bd2e-0b78-455d-acde-18dee8ffa09e")
+		(uuid "5e2d9f70-0f59-4770-a5a9-73b6b4822b0c")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d1e83c10-febe-4c01-bb43-60d3330605fc")
+		(uuid "bb60b647-d814-405d-b101-88e61ea816ff")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +42,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c467580b-fc68-49e6-ab4b-19addea50e96")
+		(uuid "dbba1bf3-641f-4de3-978a-8caad76d8dfa")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +53,7 @@
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "18c91c2e-70ae-4467-9fd3-2d5852bf46bf")
+		(uuid "ab15f3b8-5589-46a6-a519-8f8441315459")
 		(effects
 			(font
 				(size 1 1)
@@ -71,7 +71,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "aabe5bc2-48d8-4bc7-8101-e3a69ea4fe4f")
+		(uuid "1558e6c1-17b7-4d62-ba88-fdd97298c61b")
 	)
 	(fp_line
 		(start -6.77 -0.296)
@@ -81,7 +81,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "2f79780f-0562-42e6-8dfc-6ee4c995b0fa")
+		(uuid "47661f95-dd8d-4359-896a-b25f5a454a43")
 	)
 	(fp_line
 		(start -6.77 10.15)
@@ -91,7 +91,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "28ee877f-c807-43d3-a817-d81516e93a14")
+		(uuid "6ed46b16-6598-486e-b534-fbfaea484815")
 	)
 	(fp_line
 		(start 2.05 -5.07)
@@ -101,7 +101,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "5c1628a0-4e07-4157-bdd2-06376a8e9c1b")
+		(uuid "b297bddc-634a-4121-a11a-aa53e5b3721c")
 	)
 	(fp_line
 		(start 2.05 10.15)
@@ -111,7 +111,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "d7ddeeba-2628-40a6-be2e-70279b864e10")
+		(uuid "1275290f-ae7c-42ab-9380-0199c5c77513")
 	)
 	(fp_poly
 		(pts
@@ -123,7 +123,7 @@
 		)
 		(fill yes)
 		(layer "F.SilkS")
-		(uuid "80656a12-c8e1-4fde-92c5-dbfbd2e4a4e5")
+		(uuid "96391851-a039-4e66-a926-057031d65991")
 	)
 	(fp_rect
 		(start -6.91 -5.21)
@@ -134,7 +134,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "3a59c703-0c89-4d1c-8b86-4733286f42a5")
+		(uuid "443af159-c2c0-46fc-ba05-1583e9f37c70")
 	)
 	(fp_poly
 		(pts
@@ -146,12 +146,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "481552c3-3c66-45c9-82ea-47510b29c7b8")
+		(uuid "4594cd3a-ed25-4dbb-94be-dbd5b43de14b")
 	)
 	(fp_text user "${REFERENCE}"
 		(at -2.36 2.54 0)
 		(layer "F.Fab")
-		(uuid "b9ec8e7a-7829-4582-ba9b-c7a431f10b5a")
+		(uuid "143bbd2f-1ae2-4e27-87a7-002a5d9e5123")
 		(effects
 			(font
 				(size 1 1)
@@ -166,7 +166,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.125)
-		(uuid "d4528c1f-7b72-4158-8a47-530ab38194c0")
+		(uuid "b9df0c7d-8909-4b76-8143-07a1c4e2a20a")
 	)
 	(pad "2" thru_hole circle
 		(at 0 2.54)
@@ -174,7 +174,7 @@
 		(drill 1.4)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "4de5a4d2-e059-442e-adf5-de8659e14d0c")
+		(uuid "d3182897-20c5-4cef-85e5-71ae1353930f")
 	)
 	(pad "3" thru_hole circle
 		(at 0 5.08)
@@ -182,18 +182,18 @@
 		(drill 1.4)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "0a721195-54d6-4b3b-8245-b1e37c2fc539")
+		(uuid "e708f481-179c-4a5a-b885-9cb6526c9f38")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Converter_DCDC.3dshapes/Converter_DCDC_TRACO_TSR2-24xxN_TSR2-24xxxN_THT.step"
+	(model "${MPS_KICAD_LIBS}/3D_Model/GlobalLib_ICs/TSR 2-2412N--3DModel-STEP-56544.STEP"
 		(offset
-			(xyz 0 0 0)
+			(xyz -2.5 -2.5 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+			(xyz -90 -0 90)
 		)
 	)
 )
