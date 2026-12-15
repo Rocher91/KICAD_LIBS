@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 0 -2.38 0)
 		(layer "F.SilkS")
-		(uuid "d789f9b6-76a3-4198-9b40-5e5b0489edce")
+		(uuid "8d7acc3b-b2d4-405c-8a21-6060b146ddd5")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 	(property "Value" "PinHeader_1x02_P2.54mm_Vertical"
 		(at 0 4.92 0)
 		(layer "F.Fab")
-		(uuid "e5fe03a9-5a06-47bb-861c-ba7a9422d94c")
+		(uuid "ea70bbb8-32ea-4e7a-89e6-10be27907c02")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5ee08e87-d951-4f0e-b473-9e6104dda162")
+		(uuid "ef327a2f-5adf-410c-a42a-9f58ba2b9727")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +42,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "585586cb-ff2a-4cb3-b243-7559ebd27dd9")
+		(uuid "794ec557-1751-4a83-820f-c7900a997437")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +53,7 @@
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "8751823c-9862-43fb-ad8c-1de5586bb48c")
+		(uuid "b51baab7-2d30-4423-87e3-844b02019427")
 		(effects
 			(font
 				(size 1 1)
@@ -71,7 +71,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "21d8621b-cd92-4cf4-a095-d2a24441a255")
+		(uuid "450ed274-e152-4dcd-87df-a096701e6ba3")
 	)
 	(fp_line
 		(start -1.38 0)
@@ -81,7 +81,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "7c3f1e69-6566-4561-b419-a1387dc1cc10")
+		(uuid "767e30be-2355-4195-b4d1-fb060234f596")
 	)
 	(fp_line
 		(start -1.38 1.27)
@@ -91,7 +91,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "9a1b02ab-3216-4d05-9340-07803fff80f3")
+		(uuid "878d6daf-6375-4a16-9f62-794fe979953c")
 	)
 	(fp_line
 		(start -1.38 1.27)
@@ -101,7 +101,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "ed1e48b2-bda2-4da2-a2e7-0a08f9a7c859")
+		(uuid "a38833cd-3263-4cb6-8a67-d6867f1c0bd9")
 	)
 	(fp_line
 		(start -1.38 3.92)
@@ -111,7 +111,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "bf8cf89f-fd69-4b07-828a-579447379bb2")
+		(uuid "bffec5a1-0827-4823-93ac-17addf90a625")
 	)
 	(fp_line
 		(start 1.38 1.27)
@@ -121,7 +121,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "9ee12f65-316b-474f-adb8-ba025f623a1f")
+		(uuid "5d80a996-df86-40ee-8057-5294abef5d0a")
 	)
 	(fp_rect
 		(start -1.77 -1.77)
@@ -132,7 +132,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "c2b81ca7-7fc2-4530-8ea1-6376a0cbc2a8")
+		(uuid "e0829edc-0acd-41d8-894d-82c7e8b80ce7")
 	)
 	(fp_line
 		(start -1.27 -0.635)
@@ -142,7 +142,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "842ff871-37dc-496f-a221-d5466df1dacd")
+		(uuid "b62d5d5e-010e-4b3f-9306-e33cba4dcc52")
 	)
 	(fp_line
 		(start -1.27 3.81)
@@ -152,7 +152,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "c5451883-7f79-43a5-9f36-ec570603e11c")
+		(uuid "6997cb41-56ae-47f5-9c12-8570c05a0cf0")
 	)
 	(fp_line
 		(start -0.635 -1.27)
@@ -162,7 +162,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "01ae9c8a-a7a5-4a15-a9d3-def6be3bcfd1")
+		(uuid "d2a0fe65-e231-491f-87db-6fc9e48940ce")
 	)
 	(fp_line
 		(start 1.27 -1.27)
@@ -172,7 +172,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "d7045658-3c56-47a9-b16a-2b3719c20b3c")
+		(uuid "deaaa520-e565-4b11-9946-76e4b8f2ad94")
 	)
 	(fp_line
 		(start 1.27 3.81)
@@ -182,12 +182,12 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "058059e2-c3e8-4d22-b079-974df323788b")
+		(uuid "e807f87f-93eb-4496-be5b-3e3b5d1d0871")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 1.27 90)
 		(layer "F.Fab")
-		(uuid "f8c636bb-a8ba-4607-abd8-4ccf05fce2d2")
+		(uuid "c2c88ae0-4f15-4280-b10d-18c5d0ab5ee5")
 		(effects
 			(font
 				(size 1 1)
@@ -201,7 +201,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "19387a15-5748-4a83-bca1-5863a8701433")
+		(uuid "bc730235-8930-40b2-b274-c669af115db6")
 	)
 	(pad "2" thru_hole circle
 		(at 0 2.54)
@@ -209,10 +209,10 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "c03c9803-2057-462e-a315-0b68f045dfcd")
+		(uuid "895e4444-7925-423a-9ae7-e86498a850df")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
+	(model "${MPS_KICAD_LIBS}/3D_Model/GlobalLib_Connectors/PinHeader_1x02_P2.54mm_Vertical.step"
 		(offset
 			(xyz 0 0 0)
 		)

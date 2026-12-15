@@ -1,0 +1,1931 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "kicad_symbol_editor")
+	(generator_version "10.0")
+	(symbol "Hex_Spacer"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "H"
+			(at 0 2.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Hex_Spacer"
+			(at 0 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Hexagonal Spacer, with internal thread"
+			(at 0 -8.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "mounting"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Hex_Spacer_1_0"
+			(polyline
+				(pts
+					(xy -1.143 -1.016) (xy -2.3217 -0.0048)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.143 -5.2094) (xy -1.143 -1.016)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.1447 0.561) (xy 0.258 0.5523) (xy 0.3673 0.5383) (xy 0.4721 0.5191) (xy 0.5719 0.495) (xy 0.666 0.4665)
+					(xy 0.7538 0.4336) (xy 0.8348 0.3968) (xy 0.9085 0.3563) (xy 0.9741 0.3124) (xy 1.0313 0.2653)
+					(xy 1.0793 0.2155) (xy 1.0998 0.1896) (xy 1.1177 0.1631) (xy 1.1331 0.136) (xy 1.1458 0.1084) (xy 1.1559 0.0803)
+					(xy 1.1631 0.0517) (xy 1.1675 0.0228) (xy 1.169 -0.0066) (xy 1.1675 -0.036) (xy 1.1631 -0.0649)
+					(xy 1.1559 -0.0935) (xy 1.1458 -0.1216) (xy 1.1331 -0.1492) (xy 1.1177 -0.1763) (xy 1.0998 -0.2028)
+					(xy 1.0793 -0.2287) (xy 1.0565 -0.2539) (xy 1.0313 -0.2785) (xy 1.0038 -0.3024) (xy 0.9741 -0.3256)
+					(xy 0.9423 -0.3479) (xy 0.9085 -0.3695) (xy 0.8726 -0.3902) (xy 0.8348 -0.41) (xy 0.7952 -0.4289)
+					(xy 0.7538 -0.4468) (xy 0.7107 -0.4638) (xy 0.666 -0.4797) (xy 0.6197 -0.4945) (xy 0.5719 -0.5082)
+					(xy 0.5227 -0.5208) (xy 0.4721 -0.5323) (xy 0.4203 -0.5425) (xy 0.3673 -0.5515) (xy 0.3132 -0.5591)
+					(xy 0.258 -0.5655) (xy 0.2018 -0.5705) (xy 0.1447 -0.5742) (xy 0.0867 -0.5764) (xy 0.028 -0.5771)
+					(xy -0.0887 -0.5742) (xy -0.202 -0.5655) (xy -0.3113 -0.5515) (xy -0.4161 -0.5323) (xy -0.5159 -0.5082)
+					(xy -0.61 -0.4797) (xy -0.6978 -0.4468) (xy -0.7788 -0.41) (xy -0.8525 -0.3695) (xy -0.9181 -0.3256)
+					(xy -0.9753 -0.2785) (xy -1.0233 -0.2287) (xy -1.0438 -0.2028) (xy -1.0617 -0.1763) (xy -1.0771 -0.1492)
+					(xy -1.0898 -0.1216) (xy -1.0999 -0.0935) (xy -1.1071 -0.0649) (xy -1.1115 -0.036) (xy -1.113 -0.0066)
+					(xy -1.1115 0.0228) (xy -1.1071 0.0517) (xy -1.0999 0.0803) (xy -1.0898 0.1084) (xy -1.0771 0.136)
+					(xy -1.0617 0.1631) (xy -1.0438 0.1896) (xy -1.0233 0.2155) (xy -1.0005 0.2407) (xy -0.9753 0.2653)
+					(xy -0.9478 0.2892) (xy -0.9181 0.3124) (xy -0.8863 0.3347) (xy -0.8525 0.3563) (xy -0.8166 0.377)
+					(xy -0.7788 0.3968) (xy -0.7392 0.4157) (xy -0.6978 0.4336) (xy -0.6547 0.4506) (xy -0.61 0.4665)
+					(xy -0.5637 0.4813) (xy -0.5159 0.495) (xy -0.4667 0.5076) (xy -0.4161 0.5191) (xy -0.3643 0.5293)
+					(xy -0.3113 0.5383) (xy -0.2572 0.5459) (xy -0.202 0.5523) (xy -0.1458 0.5573) (xy -0.0887 0.561)
+					(xy -0.0307 0.5632) (xy 0.028 0.5639) (xy 0.1447 0.561)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.2145 -1.016) (xy -1.143 -1.016)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.2145 -5.2094) (xy 1.2145 -1.016)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.3932 -0.0048) (xy 1.2145 -1.016)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.4206 -0.0045) (xy 2.4206 -4.1981) (xy 1.2419 -5.2094) (xy -1.143 -5.2094) (xy -2.3481 -4.1981)
+					(xy -2.3481 -0.0045) (xy -1.1425 1.0068) (xy 1.215 1.0068) (xy 2.4206 -0.0045)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Hex_Spacer_1_1"
+			(polyline
+				(pts
+					(xy 2.4206 -0.0045) (xy 2.4206 -4.1981) (xy 1.2419 -5.2094) (xy -1.143 -5.2094) (xy -2.3481 -4.1981)
+					(xy -2.3481 -0.0066) (xy -1.113 -0.0066) (xy -1.1115 -0.036) (xy -1.1071 -0.0649) (xy -1.0999 -0.0935)
+					(xy -1.0898 -0.1216) (xy -1.0771 -0.1492) (xy -1.0617 -0.1763) (xy -1.0438 -0.2028) (xy -1.0233 -0.2287)
+					(xy -0.9753 -0.2785) (xy -0.9181 -0.3256) (xy -0.8525 -0.3695) (xy -0.7788 -0.41) (xy -0.6978 -0.4468)
+					(xy -0.61 -0.4797) (xy -0.5159 -0.5082) (xy -0.4161 -0.5323) (xy -0.3113 -0.5515) (xy -0.202 -0.5655)
+					(xy -0.0887 -0.5742) (xy 0.028 -0.5771) (xy 0.0867 -0.5764) (xy 0.1447 -0.5742) (xy 0.2018 -0.5705)
+					(xy 0.258 -0.5655) (xy 0.3132 -0.5591) (xy 0.3673 -0.5515) (xy 0.4203 -0.5425) (xy 0.4721 -0.5323)
+					(xy 0.5227 -0.5208) (xy 0.5719 -0.5082) (xy 0.6197 -0.4945) (xy 0.666 -0.4797) (xy 0.7107 -0.4638)
+					(xy 0.7538 -0.4468) (xy 0.7952 -0.4289) (xy 0.8348 -0.41) (xy 0.8726 -0.3902) (xy 0.9085 -0.3695)
+					(xy 0.9423 -0.3479) (xy 0.9741 -0.3256) (xy 1.0038 -0.3024) (xy 1.0313 -0.2785) (xy 1.0565 -0.2539)
+					(xy 1.0793 -0.2287) (xy 1.0998 -0.2028) (xy 1.1177 -0.1763) (xy 1.1331 -0.1492) (xy 1.1458 -0.1216)
+					(xy 1.1559 -0.0935) (xy 1.1631 -0.0649) (xy 1.1675 -0.036) (xy 1.169 -0.0066) (xy 1.1675 0.0228)
+					(xy 1.1631 0.0517) (xy 1.1559 0.0803) (xy 1.1458 0.1084) (xy 1.1331 0.136) (xy 1.1177 0.1631) (xy 1.0998 0.1896)
+					(xy 1.0793 0.2155) (xy 1.0313 0.2653) (xy 0.9741 0.3124) (xy 0.9085 0.3563) (xy 0.8348 0.3968)
+					(xy 0.7538 0.4336) (xy 0.666 0.4665) (xy 0.5719 0.495) (xy 0.4721 0.5191) (xy 0.3673 0.5383) (xy 0.258 0.5523)
+					(xy 0.1447 0.561) (xy 0.028 0.5639) (xy -0.0307 0.5632) (xy -0.0887 0.561) (xy -0.1458 0.5573)
+					(xy -0.202 0.5523) (xy -0.2572 0.5459) (xy -0.3113 0.5383) (xy -0.3643 0.5293) (xy -0.4161 0.5191)
+					(xy -0.4667 0.5076) (xy -0.5159 0.495) (xy -0.5637 0.4813) (xy -0.61 0.4665) (xy -0.6547 0.4506)
+					(xy -0.6978 0.4336) (xy -0.7392 0.4157) (xy -0.7788 0.3968) (xy -0.8166 0.377) (xy -0.8525 0.3563)
+					(xy -0.8863 0.3347) (xy -0.9181 0.3124) (xy -0.9478 0.2892) (xy -0.9753 0.2653) (xy -1.0005 0.2407)
+					(xy -1.0233 0.2155) (xy -1.0438 0.1896) (xy -1.0617 0.1631) (xy -1.0771 0.136) (xy -1.0898 0.1084)
+					(xy -1.0999 0.0803) (xy -1.1071 0.0517) (xy -1.1115 0.0228) (xy -1.113 -0.0066) (xy -2.3481 -0.0066)
+					(xy -2.3481 -0.0045) (xy -1.1425 1.0068) (xy 1.215 1.0068) (xy 2.4206 -0.0045)
+				)
+				(stroke
+					(width -0.0001)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "MountingHole"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "H"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 3.175 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "MountingHole_0_1"
+			(circle
+				(center 0 0)
+				(radius 1.27)
+				(stroke
+					(width 1.27)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "MountingHole_Pad"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "H"
+			(at 0 6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 0 4.445 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*Pad*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "MountingHole_Pad_0_1"
+			(circle
+				(center 0 1.27)
+				(radius 1.27)
+				(stroke
+					(width 1.27)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "MountingHole_Pad_1_1"
+			(pin input line
+				(at 0 -2.54 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "MountingHole_Pad_D2.5mm"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "H"
+			(at 0 6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole_Pad_MP"
+			(at 0 4.445 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "GlobalLib_Mechanical:MountingHole_2.5mm_Pad_Via"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection as pad named MP"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*Pad*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "MountingHole_Pad_D2.5mm_0_1"
+			(circle
+				(center 0 1.27)
+				(radius 1.27)
+				(stroke
+					(width 1.27)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "MountingHole_Pad_D2.5mm_1_1"
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 2.54)
+				(name "MP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "MountingHole_Pad_D3.2mm"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "H"
+			(at 0 6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole_Pad_D3.2mm"
+			(at 0 4.445 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "GlobalLib_Mechanical:MountingHole_3.2mm_M3_Pad_Via"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection as pad named MP"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*Pad*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "MountingHole_Pad_D3.2mm_0_1"
+			(circle
+				(center 0 1.27)
+				(radius 1.27)
+				(stroke
+					(width 1.27)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "MountingHole_Pad_D3.2mm_1_1"
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 2.54)
+				(name "MP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Mounting_Screw"
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "H"
+			(at 0 4.064 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Mounting_Screw"
+			(at 0 -3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting screw"
+			(at 0 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "mounting screw"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Screw?Generic*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Mounting_Screw_0_1"
+			(polyline
+				(pts
+					(xy -0.635 1.27) (xy 0.635 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.635 0.635) (xy 0.635 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.635 0) (xy 0.635 0.635)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.635 -0.635) (xy 0.635 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.635 -1.27) (xy 0.635 -0.635)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Mounting_Screw_1_1"
+			(polyline
+				(pts
+					(xy 0.635 -1.27) (xy 0.635 1.27) (xy 1.27 1.27) (xy 1.27 2.54) (xy 0.254 2.54) (xy 0.254 1.905)
+					(xy -0.254 1.905) (xy -0.254 2.54) (xy -1.27 2.54) (xy -1.27 1.27) (xy -0.635 1.27) (xy -0.635 -1.27)
+					(xy 0.635 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Spacer"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "H"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Spacer"
+			(at 0 -7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Round spacer, clearance hole"
+			(at 0 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "mounting"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Spacer_1_0"
+			(polyline
+				(pts
+					(xy -1.6352 -0.0123) (xy -1.5879 -0.2099)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy -1.5879 -0.2099) (xy -1.4082 -0.5798) (xy -0.7527 -0.8398) (xy 0 -0.8398)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 0 0.8152) (xy -0.9031 0.8152) (xy -1.6352 0.4447) (xy -1.6352 -0.0123)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.8398) (xy 0.5404 -0.7934)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 0 -1.219) (xy -1.3169 -1.219) (xy -2.3845 -0.6787) (xy -2.3845 -0.0123)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.1227 1.1928) (xy 0.2438 1.1881) (xy 0.3631 1.1804) (xy 0.4806 1.1698) (xy 0.5959 1.1564)
+					(xy 0.7091 1.1401) (xy 0.8199 1.1211) (xy 0.9282 1.0995) (xy 1.0338 1.0753) (xy 1.1366 1.0487)
+					(xy 1.2365 1.0196) (xy 1.3332 0.9883) (xy 1.4267 0.9546) (xy 1.5168 0.9188) (xy 1.6033 0.8809)
+					(xy 1.6861 0.8409) (xy 1.7651 0.799) (xy 1.84 0.7552) (xy 1.9108 0.7096) (xy 1.9773 0.6623) (xy 2.0393 0.6134)
+					(xy 2.0967 0.5628) (xy 2.1494 0.5108) (xy 2.1971 0.4574) (xy 2.2398 0.4026) (xy 2.2773 0.3465)
+					(xy 2.2941 0.318) (xy 2.3095 0.2892) (xy 2.3235 0.2602) (xy 2.3361 0.2309) (xy 2.3473 0.2013) (xy 2.3571 0.1714)
+					(xy 2.3654 0.1414) (xy 2.3722 0.1111) (xy 2.3776 0.0805) (xy 2.3814 0.0498) (xy 2.3838 0.0188)
+					(xy 2.3845 -0.0123) (xy 2.3845 -4.2057) (xy 2.3838 -4.2368) (xy 2.3814 -4.2678) (xy 2.3776 -4.2985)
+					(xy 2.3722 -4.3291) (xy 2.3654 -4.3594) (xy 2.3571 -4.3895) (xy 2.3473 -4.4193) (xy 2.3361 -4.4489)
+					(xy 2.3095 -4.5073) (xy 2.2773 -4.5645) (xy 2.2398 -4.6206) (xy 2.1971 -4.6754) (xy 2.1494 -4.7288)
+					(xy 2.0967 -4.7809) (xy 2.0393 -4.8314) (xy 1.9773 -4.8804) (xy 1.9108 -4.9277) (xy 1.84 -4.9733)
+					(xy 1.7651 -5.017) (xy 1.6861 -5.0589) (xy 1.6033 -5.0989) (xy 1.5168 -5.1368) (xy 1.4267 -5.1726)
+					(xy 1.3332 -5.2063) (xy 1.2365 -5.2377) (xy 1.1366 -5.2667) (xy 1.0338 -5.2934) (xy 0.9282 -5.3175)
+					(xy 0.8199 -5.3391) (xy 0.7091 -5.3581) (xy 0.5959 -5.3744) (xy 0.4806 -5.3878) (xy 0.3631 -5.3985)
+					(xy 0.2438 -5.4061) (xy 0.1227 -5.4108) (xy 0 -5.4124) (xy -0.1227 -5.4108) (xy -0.2438 -5.4061)
+					(xy -0.3631 -5.3985) (xy -0.4806 -5.3879) (xy -0.5959 -5.3744) (xy -0.7091 -5.3581) (xy -0.8199 -5.3391)
+					(xy -0.9282 -5.3175) (xy -1.0338 -5.2934) (xy -1.1366 -5.2667) (xy -1.2365 -5.2377) (xy -1.3332 -5.2063)
+					(xy -1.4267 -5.1726) (xy -1.5168 -5.1368) (xy -1.6033 -5.0989) (xy -1.6861 -5.0589) (xy -1.7651 -5.017)
+					(xy -1.84 -4.9733) (xy -1.9108 -4.9277) (xy -1.9773 -4.8804) (xy -2.0393 -4.8314) (xy -2.0967 -4.7809)
+					(xy -2.1494 -4.7288) (xy -2.1972 -4.6754) (xy -2.2398 -4.6206) (xy -2.2773 -4.5645) (xy -2.3095 -4.5073)
+					(xy -2.3361 -4.4489) (xy -2.3571 -4.3895) (xy -2.3722 -4.3291) (xy -2.3814 -4.2678) (xy -2.3845 -4.2057)
+					(xy -2.3845 -0.0123) (xy -2.3814 0.0498) (xy -2.3722 0.1111) (xy -2.3571 0.1714) (xy -2.3361 0.2309)
+					(xy -2.3095 0.2892) (xy -2.2773 0.3465) (xy -2.2398 0.4026) (xy -2.1971 0.4574) (xy -2.0967 0.5629)
+					(xy -1.9773 0.6623) (xy -1.84 0.7552) (xy -1.6861 0.8409) (xy -1.5168 0.9188) (xy -1.3332 0.9883)
+					(xy -1.1366 1.0487) (xy -0.9282 1.0995) (xy -0.7091 1.1401) (xy -0.4806 1.1698) (xy -0.2438 1.1881)
+					(xy 0 1.1943) (xy 0.1227 1.1928)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.5404 -0.7934) (xy 1.0088 -0.6635)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 0.9282 -1.1241) (xy 0.6429 -1.1852) (xy 0.3292 -1.219) (xy 0 -1.219)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 1.0088 -0.6635) (xy 1.2892 -0.5523) (xy 1.498 -0.3948) (xy 1.5879 -0.2099)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.5879 -0.2099) (xy 1.6352 -0.0123)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 1.6352 -0.0123) (xy 1.6352 0.4447) (xy 0.9031 0.8152) (xy 0 0.8152)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 1.6861 -0.8656) (xy 1.4704 -0.9747) (xy 1.2134 -1.0631) (xy 0.9282 -1.1241)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 2.3845 -0.0123) (xy 2.3845 -0.3455) (xy 2.1176 -0.6472) (xy 1.6861 -0.8656)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Spacer_1_1"
+			(polyline
+				(pts
+					(xy 0.1227 1.1928) (xy 0.2438 1.1881) (xy 0.3631 1.1804) (xy 0.4806 1.1698) (xy 0.5959 1.1564)
+					(xy 0.7091 1.1401) (xy 0.8199 1.1211) (xy 0.9282 1.0995) (xy 1.0338 1.0753) (xy 1.1366 1.0487)
+					(xy 1.2365 1.0196) (xy 1.3332 0.9883) (xy 1.4267 0.9546) (xy 1.5168 0.9188) (xy 1.6033 0.8809)
+					(xy 1.6861 0.8409) (xy 1.7651 0.799) (xy 1.84 0.7552) (xy 1.9108 0.7096) (xy 1.9773 0.6623) (xy 2.0393 0.6134)
+					(xy 2.0967 0.5628) (xy 2.1494 0.5108) (xy 2.1971 0.4574) (xy 2.2398 0.4026) (xy 2.2773 0.3465)
+					(xy 2.2941 0.318) (xy 2.3095 0.2892) (xy 2.3235 0.2602) (xy 2.3361 0.2309) (xy 2.3473 0.2013) (xy 2.3571 0.1714)
+					(xy 2.3654 0.1414) (xy 2.3722 0.1111) (xy 2.3776 0.0805) (xy 2.3814 0.0498) (xy 2.3838 0.0188)
+					(xy 2.3845 -0.0123) (xy 2.3845 -4.2057) (xy 2.3838 -4.2368) (xy 2.3814 -4.2678) (xy 2.3776 -4.2985)
+					(xy 2.3722 -4.3291) (xy 2.3654 -4.3594) (xy 2.3571 -4.3895) (xy 2.3473 -4.4193) (xy 2.3361 -4.4489)
+					(xy 2.3095 -4.5073) (xy 2.2773 -4.5645) (xy 2.2398 -4.6206) (xy 2.1971 -4.6754) (xy 2.1494 -4.7288)
+					(xy 2.0967 -4.7809) (xy 2.0393 -4.8314) (xy 1.9773 -4.8804) (xy 1.9108 -4.9277) (xy 1.84 -4.9733)
+					(xy 1.7651 -5.017) (xy 1.6861 -5.0589) (xy 1.6033 -5.0989) (xy 1.5168 -5.1368) (xy 1.4267 -5.1726)
+					(xy 1.3332 -5.2063) (xy 1.2365 -5.2377) (xy 1.1366 -5.2667) (xy 1.0338 -5.2934) (xy 0.9282 -5.3175)
+					(xy 0.8199 -5.3391) (xy 0.7091 -5.3581) (xy 0.5959 -5.3744) (xy 0.4806 -5.3878) (xy 0.3631 -5.3985)
+					(xy 0.2438 -5.4061) (xy 0.1227 -5.4108) (xy 0 -5.4124) (xy -0.1227 -5.4108) (xy -0.2438 -5.4061)
+					(xy -0.3631 -5.3985) (xy -0.4806 -5.3879) (xy -0.5959 -5.3744) (xy -0.7091 -5.3581) (xy -0.8199 -5.3391)
+					(xy -0.9282 -5.3175) (xy -1.0338 -5.2934) (xy -1.1366 -5.2667) (xy -1.2365 -5.2377) (xy -1.3332 -5.2063)
+					(xy -1.4267 -5.1726) (xy -1.5168 -5.1368) (xy -1.6033 -5.0989) (xy -1.6861 -5.0589) (xy -1.7651 -5.017)
+					(xy -1.84 -4.9733) (xy -1.9108 -4.9277) (xy -1.9773 -4.8804) (xy -2.0393 -4.8314) (xy -2.0967 -4.7809)
+					(xy -2.1494 -4.7288) (xy -2.1972 -4.6754) (xy -2.2398 -4.6206) (xy -2.2773 -4.5645) (xy -2.3095 -4.5073)
+					(xy -2.3361 -4.4489) (xy -2.3571 -4.3895) (xy -2.3722 -4.3291) (xy -2.3814 -4.2678) (xy -2.3845 -4.2057)
+					(xy -2.3845 -0.0123) (xy -2.3814 0.0498) (xy -2.3722 0.1111) (xy -2.3571 0.1714) (xy -2.3361 0.2309)
+					(xy -2.3095 0.2892) (xy -2.2773 0.3465) (xy -2.2398 0.4026) (xy -2.1971 0.4574) (xy -2.0967 0.5629)
+					(xy -1.9773 0.6623) (xy -1.84 0.7552) (xy -1.6861 0.8409) (xy -1.5168 0.9188) (xy -1.3332 0.9883)
+					(xy -1.1366 1.0487) (xy -0.9282 1.0995) (xy -0.7091 1.1401) (xy -0.4806 1.1698) (xy -0.2438 1.1881)
+					(xy 0 1.1943) (xy 0.1227 1.1928)
+				)
+				(stroke
+					(width -0.0001)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Split_Washer"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "H"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Split_Washer"
+			(at 0.254 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Split washer, like DIN7980 or DIN127"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "mounting"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Split_Washer_1_0"
+			(polyline
+				(pts
+					(xy -2.3846 -0.2446) (xy -2.3846 0.2446)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy -1.5879 0.0471) (xy -1.4082 -0.3228) (xy -0.7527 -0.5829) (xy 0 -0.5829)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.5829) (xy 0.5404 -0.5364)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 0 -0.962) (xy -1.317 -0.962) (xy -2.3845 -0.4218) (xy -2.3846 0.2446)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 0 -1.4513) (xy -1.317 -1.4513) (xy -2.3845 -0.911) (xy -2.3846 -0.2446)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.0839 1.0712) (xy 0.1663 1.0687) (xy 0.2471 1.0645) (xy 0.3262 1.0587) (xy 0.4035 1.0514)
+					(xy 0.479 1.0426) (xy 0.5526 1.0324) (xy 0.6243 1.0209) (xy 0.6939 1.0081) (xy 0.7614 0.994) (xy 0.8267 0.9788)
+					(xy 0.8897 0.9625) (xy 0.9504 0.9451) (xy 1.0086 0.9268) (xy 1.0644 0.9075) (xy 1.1177 0.8873)
+					(xy 1.1683 0.8663) (xy 1.2162 0.8446) (xy 1.2613 0.8221) (xy 1.3036 0.799) (xy 1.3429 0.7754) (xy 1.3793 0.7512)
+					(xy 1.4126 0.7265) (xy 1.4428 0.7015) (xy 1.4697 0.6761) (xy 1.4934 0.6504) (xy 1.5137 0.6244)
+					(xy 1.5306 0.5983) (xy 1.544 0.5721) (xy 1.5538 0.5459) (xy 1.5599 0.5196) (xy 1.5623 0.4935) (xy 1.567 0.3821)
+					(xy 1.5669 0.3675) (xy 1.5664 0.3531) (xy 1.5653 0.3387) (xy 1.5635 0.3247) (xy 1.561 0.3109) (xy 1.5577 0.2975)
+					(xy 1.5534 0.2846) (xy 1.548 0.2722) (xy 1.5299 0.3062) (xy 1.5092 0.3391) (xy 1.4604 0.4011) (xy 1.4022 0.4583)
+					(xy 1.3349 0.5108) (xy 1.259 0.5587) (xy 1.1751 0.602) (xy 1.0835 0.6409) (xy 0.9847 0.6753) (xy 0.8793 0.7054)
+					(xy 0.7675 0.7312) (xy 0.65 0.7528) (xy 0.5272 0.7704) (xy 0.3994 0.7839) (xy 0.2673 0.7934) (xy 0.1313 0.7991)
+					(xy -0.0083 0.801) (xy -0.0785 0.7999) (xy -0.1481 0.7966) (xy -0.2169 0.7912) (xy -0.2849 0.7838)
+					(xy -0.352 0.7744) (xy -0.4182 0.7631) (xy -0.4833 0.75) (xy -0.5474 0.7352) (xy -0.6103 0.7187)
+					(xy -0.672 0.7006) (xy -0.7324 0.681) (xy -0.7915 0.66) (xy -0.8491 0.6375) (xy -0.9053 0.6138)
+					(xy -0.9599 0.5888) (xy -1.013 0.5627) (xy -1.0643 0.5355) (xy -1.1139 0.5073) (xy -1.1617 0.4782)
+					(xy -1.2076 0.4481) (xy -1.2515 0.4173) (xy -1.2935 0.3858) (xy -1.3334 0.3536) (xy -1.3711 0.3209)
+					(xy -1.4066 0.2876) (xy -1.4399 0.254) (xy -1.4708 0.22) (xy -1.4993 0.1856) (xy -1.5253 0.1511)
+					(xy -1.5488 0.1165) (xy -1.5697 0.0818) (xy -1.5879 0.0471) (xy -1.5936 0.0592) (xy -1.5989 0.0714)
+					(xy -1.6039 0.0836) (xy -1.6085 0.0958) (xy -1.6128 0.1081) (xy -1.6167 0.1204) (xy -1.6202 0.1328)
+					(xy -1.6233 0.1451) (xy -1.6261 0.1575) (xy -1.6285 0.1699) (xy -1.6306 0.1823) (xy -1.6322 0.1948)
+					(xy -1.6335 0.2072) (xy -1.6345 0.2197) (xy -1.635 0.2321) (xy -1.6352 0.2446) (xy -1.6331 0.2872)
+					(xy -1.6268 0.3292) (xy -1.6164 0.3706) (xy -1.602 0.4114) (xy -1.5837 0.4514) (xy -1.5617 0.4907)
+					(xy -1.536 0.5291) (xy -1.5067 0.5667) (xy -1.4379 0.639) (xy -1.356 0.7073) (xy -1.2618 0.771)
+					(xy -1.1563 0.8297) (xy -1.0402 0.8831) (xy -0.9143 0.9308) (xy -0.7795 0.9722) (xy -0.6365 1.0071)
+					(xy -0.4863 1.0349) (xy -0.3296 1.0553) (xy -0.1672 1.0678) (xy 0 1.0721) (xy 0.0839 1.0712)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.8207 0.0181) (xy 0.8207 -0.4711)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 0.8207 0.0181) (xy 1.0068 0.0511) (xy 1.2922 0.088) (xy 1.548 0.2722)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.8207 -0.4711) (xy 1.2084 -0.8019)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 0.9282 -0.8672) (xy 0.6429 -0.9283) (xy 0.3292 -0.962) (xy 0 -0.962)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 0.9282 -0.8672) (xy 0.7989 -0.757) (xy 0.6696 -0.6467) (xy 0.5404 -0.5365)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.9282 -1.3564) (xy 0.9282 -0.8672)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 0.9282 -1.3564) (xy 0.6429 -1.4175) (xy 0.3292 -1.4513) (xy 0 -1.4513)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.2084 -0.3127) (xy 0.8207 0.0181)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.2084 -0.8019) (xy 1.2084 -0.3127)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 1.9138 -0.5433) (xy 1.701 -0.6581) (xy 1.4937 -0.7408) (xy 1.2084 -0.8019)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 2.3845 0.4892) (xy 2.3911 1.0829) (xy 1.0216 1.4513) (xy 0 1.4513)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 2.3845 0.4892) (xy 2.2681 0.0605) (xy 1.6166 -0.2107) (xy 1.2084 -0.3127)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.3845 0) (xy 2.3845 0.4892)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 2.3845 0) (xy 2.3597 -0.1389) (xy 2.2751 -0.3483) (xy 1.9138 -0.5433)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Split_Washer_1_1"
+			(bezier
+				(pts
+					(xy 0 1.4513) (xy -1.3169 1.4513) (xy -2.3845 0.911) (xy -2.3846 0.2446)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.1952 1.447) (xy 0.396 1.4343) (xy 0.6 1.4134) (xy 0.8045 1.3844) (xy 1.0071 1.3477) (xy 1.2052 1.3034)
+					(xy 1.3963 1.2517) (xy 1.5778 1.1929) (xy 1.7474 1.1271) (xy 1.9023 1.0545) (xy 2.0402 0.9754)
+					(xy 2.1584 0.89) (xy 2.2094 0.845) (xy 2.2545 0.7985) (xy 2.2934 0.7505) (xy 2.3259 0.701) (xy 2.3515 0.6501)
+					(xy 2.3701 0.5979) (xy 2.3812 0.5442) (xy 2.3845 0.4892) (xy 2.3845 0) (xy 2.3791 -0.0269) (xy 2.372 -0.0552)
+					(xy 2.3628 -0.085) (xy 2.3513 -0.1161) (xy 2.3371 -0.1483) (xy 2.32 -0.1815) (xy 2.2995 -0.2157)
+					(xy 2.2754 -0.2506) (xy 2.2618 -0.2683) (xy 2.2473 -0.2862) (xy 2.2317 -0.3042) (xy 2.215 -0.3223)
+					(xy 2.1971 -0.3406) (xy 2.1781 -0.3589) (xy 2.1578 -0.3772) (xy 2.1363 -0.3957) (xy 2.1135 -0.4142)
+					(xy 2.0893 -0.4327) (xy 2.0637 -0.4512) (xy 2.0367 -0.4697) (xy 2.0083 -0.4881) (xy 1.9783 -0.5066)
+					(xy 1.9468 -0.525) (xy 1.9138 -0.5433) (xy 1.8341 -0.5849) (xy 1.7539 -0.6235) (xy 1.6723 -0.6595)
+					(xy 1.6307 -0.6764) (xy 1.5883 -0.6927) (xy 1.5451 -0.7084) (xy 1.5009 -0.7235) (xy 1.4556 -0.738)
+					(xy 1.4091 -0.7519) (xy 1.3612 -0.7652) (xy 1.3119 -0.778) (xy 1.261 -0.7902) (xy 1.2084 -0.8019)
+					(xy 0.8207 -0.4711) (xy 0.8207 0.0181) (xy 0.9769 0.0458) (xy 1.0651 0.0644) (xy 1.1112 0.0757)
+					(xy 1.1582 0.0885) (xy 1.2061 0.103) (xy 1.2545 0.1196) (xy 1.3034 0.1383) (xy 1.3526 0.1594) (xy 1.4018 0.1832)
+					(xy 1.4509 0.2097) (xy 1.4997 0.2393) (xy 1.548 0.2722) (xy 1.5299 0.3062) (xy 1.5092 0.3391) (xy 1.486 0.3707)
+					(xy 1.4604 0.4011) (xy 1.4324 0.4303) (xy 1.4022 0.4583) (xy 1.3696 0.4852) (xy 1.3349 0.5108)
+					(xy 1.298 0.5354) (xy 1.259 0.5587) (xy 1.218 0.5809) (xy 1.1751 0.602) (xy 1.1302 0.622) (xy 1.0835 0.6409)
+					(xy 0.9847 0.6753) (xy 0.8793 0.7054) (xy 0.7675 0.7312) (xy 0.65 0.7528) (xy 0.5272 0.7704) (xy 0.3995 0.7839)
+					(xy 0.2673 0.7934) (xy 0.1313 0.7991) (xy -0.0083 0.801) (xy -0.1481 0.7966) (xy -0.2849 0.7838)
+					(xy -0.4182 0.7631) (xy -0.5474 0.7352) (xy -0.672 0.7006) (xy -0.7915 0.66) (xy -0.9053 0.6138)
+					(xy -1.013 0.5627) (xy -1.1139 0.5073) (xy -1.2076 0.4481) (xy -1.2935 0.3858) (xy -1.3711 0.3209)
+					(xy -1.4399 0.254) (xy -1.4993 0.1856) (xy -1.5488 0.1165) (xy -1.5879 0.047) (xy -1.5697 0.0127)
+					(xy -1.5487 -0.021) (xy -1.5251 -0.054) (xy -1.4989 -0.0862) (xy -1.4702 -0.1177) (xy -1.4391 -0.1484)
+					(xy -1.4056 -0.1783) (xy -1.3698 -0.2074) (xy -1.3318 -0.2356) (xy -1.2916 -0.2629) (xy -1.2493 -0.2893)
+					(xy -1.205 -0.3148) (xy -1.1587 -0.3393) (xy -1.1105 -0.3628) (xy -1.0088 -0.4066) (xy -0.9004 -0.4461)
+					(xy -0.7858 -0.4811) (xy -0.6656 -0.5113) (xy -0.5404 -0.5365) (xy -0.4107 -0.5564) (xy -0.277 -0.571)
+					(xy -0.1399 -0.5799) (xy 0 -0.5829) (xy 0.0703 -0.5821) (xy 0.1399 -0.5798) (xy 0.2088 -0.5761)
+					(xy 0.277 -0.571) (xy 0.3442 -0.5644) (xy 0.4106 -0.5564) (xy 0.476 -0.5471) (xy 0.5404 -0.5365)
+					(xy 0.9282 -0.8672) (xy 0.9282 -1.3564) (xy 0.8199 -1.378) (xy 0.7091 -1.397) (xy 0.5959 -1.4133)
+					(xy 0.4806 -1.4268) (xy 0.3631 -1.4374) (xy 0.2438 -1.445) (xy 0.1227 -1.4497) (xy 0 -1.4513) (xy -0.2438 -1.445)
+					(xy -0.4806 -1.4268) (xy -0.7091 -1.397) (xy -0.9282 -1.3564) (xy -1.1366 -1.3056) (xy -1.3332 -1.2452)
+					(xy -1.5168 -1.1757) (xy -1.6861 -1.0978) (xy -1.84 -1.0122) (xy -1.9773 -0.9193) (xy -2.0967 -0.8198)
+					(xy -2.1972 -0.7143) (xy -2.2399 -0.6595) (xy -2.2773 -0.6034) (xy -2.3095 -0.5462) (xy -2.3361 -0.4878)
+					(xy -2.3571 -0.4284) (xy -2.3722 -0.368) (xy -2.3815 -0.3067) (xy -2.3846 -0.2446) (xy -2.3846 0.2446)
+					(xy -2.3815 0.3067) (xy -2.3722 0.368) (xy -2.3571 0.4284) (xy -2.3361 0.4878) (xy -2.3095 0.5462)
+					(xy -2.2773 0.6034) (xy -2.2399 0.6595) (xy -2.1972 0.7143) (xy -2.1494 0.7678) (xy -2.0967 0.8198)
+					(xy -2.0393 0.8703) (xy -1.9773 0.9193) (xy -1.9108 0.9666) (xy -1.84 1.0122) (xy -1.7651 1.0559)
+					(xy -1.6861 1.0979) (xy -1.6033 1.1378) (xy -1.5168 1.1757) (xy -1.4267 1.2116) (xy -1.3332 1.2452)
+					(xy -1.2365 1.2766) (xy -1.1366 1.3056) (xy -1.0338 1.3323) (xy -0.9282 1.3564) (xy -0.8199 1.3781)
+					(xy -0.7091 1.397) (xy -0.5959 1.4133) (xy -0.4806 1.4268) (xy -0.3632 1.4374) (xy -0.2438 1.445)
+					(xy -0.1227 1.4497) (xy 0 1.4513) (xy 0.1952 1.447)
+				)
+				(stroke
+					(width -0.0001)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Washer"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "H"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Washer"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Regular washer, like DIN125, ISO7090 or ISO7089"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "mounting"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Washer_1_0"
+			(polyline
+				(pts
+					(xy -2.3845 -0.2917) (xy -2.3845 0.1976)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy -1.5879 0) (xy -1.4082 -0.3699) (xy -0.7527 -0.6299) (xy 0 -0.6299)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 0 1.4042) (xy -1.3169 1.4042) (xy -2.3845 0.864) (xy -2.3845 0.1976)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -0.6299) (xy 0.5404 -0.5835)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 0 -1.0091) (xy -1.3169 -1.0091) (xy -2.3845 -0.4689) (xy -2.3845 0.1976)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 0 -1.4983) (xy -1.3169 -1.4983) (xy -2.3845 -0.9581) (xy -2.3845 -0.2917)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.0811 1.024) (xy 0.1616 1.021) (xy 0.2415 1.016) (xy 0.3205 1.009) (xy 0.3986 1.0001) (xy 0.4756 0.9893)
+					(xy 0.5514 0.9766) (xy 0.6258 0.9621) (xy 0.6987 0.9457) (xy 0.77 0.9276) (xy 0.8396 0.9077) (xy 0.9072 0.886)
+					(xy 0.9729 0.8627) (xy 1.0363 0.8377) (xy 1.0975 0.811) (xy 1.1563 0.7827) (xy 1.2122 0.753) (xy 1.2649 0.722)
+					(xy 1.3144 0.6899) (xy 1.3605 0.6567) (xy 1.4033 0.6224) (xy 1.4426 0.5872) (xy 1.4784 0.5511)
+					(xy 1.5108 0.5142) (xy 1.5395 0.4766) (xy 1.5645 0.4382) (xy 1.5757 0.4188) (xy 1.5859 0.3993)
+					(xy 1.5952 0.3796) (xy 1.6035 0.3598) (xy 1.6109 0.3398) (xy 1.6173 0.3198) (xy 1.6228 0.2996)
+					(xy 1.6272 0.2794) (xy 1.6307 0.259) (xy 1.6332 0.2386) (xy 1.6347 0.2181) (xy 1.6352 0.1976) (xy 1.635 0.1851)
+					(xy 1.6345 0.1726) (xy 1.6335 0.1602) (xy 1.6322 0.1477) (xy 1.6306 0.1353) (xy 1.6285 0.1228)
+					(xy 1.6261 0.1104) (xy 1.6233 0.0981) (xy 1.6202 0.0857) (xy 1.6167 0.0734) (xy 1.6128 0.0611)
+					(xy 1.6085 0.0488) (xy 1.6039 0.0365) (xy 1.5989 0.0243) (xy 1.5936 0.0121) (xy 1.5879 0) (xy 1.5487 0.068)
+					(xy 1.4989 0.1333) (xy 1.4391 0.1955) (xy 1.3698 0.2545) (xy 1.2916 0.31) (xy 1.2049 0.3618) (xy 1.1105 0.4098)
+					(xy 1.0088 0.4537) (xy 0.9004 0.4932) (xy 0.7858 0.5281) (xy 0.6656 0.5583) (xy 0.5404 0.5835)
+					(xy 0.4106 0.6035) (xy 0.277 0.618) (xy 0.1399 0.6269) (xy 0 0.6299) (xy -0.1399 0.6269) (xy -0.277 0.618)
+					(xy -0.4106 0.6035) (xy -0.5404 0.5835) (xy -0.6656 0.5583) (xy -0.7858 0.5281) (xy -0.9004 0.4932)
+					(xy -1.0088 0.4537) (xy -1.1105 0.4098) (xy -1.1587 0.3863) (xy -1.205 0.3619) (xy -1.2493 0.3364)
+					(xy -1.2916 0.31) (xy -1.3318 0.2827) (xy -1.3698 0.2545) (xy -1.4056 0.2254) (xy -1.4391 0.1955)
+					(xy -1.4703 0.1648) (xy -1.499 0.1333) (xy -1.5251 0.1011) (xy -1.5487 0.0681) (xy -1.5697 0.0344)
+					(xy -1.5879 0.0001) (xy -1.5936 0.0122) (xy -1.599 0.0244) (xy -1.604 0.0366) (xy -1.6086 0.0489)
+					(xy -1.6128 0.0612) (xy -1.6167 0.0735) (xy -1.6202 0.0858) (xy -1.6234 0.0981) (xy -1.6261 0.1105)
+					(xy -1.6285 0.1229) (xy -1.6306 0.1353) (xy -1.6322 0.1478) (xy -1.6335 0.1602) (xy -1.6345 0.1726)
+					(xy -1.635 0.1851) (xy -1.6352 0.1976) (xy -1.6331 0.2402) (xy -1.6268 0.2822) (xy -1.6164 0.3236)
+					(xy -1.602 0.3643) (xy -1.5837 0.4044) (xy -1.5617 0.4436) (xy -1.536 0.4821) (xy -1.5067 0.5197)
+					(xy -1.4379 0.592) (xy -1.356 0.6602) (xy -1.2618 0.7239) (xy -1.1563 0.7827) (xy -1.0402 0.8361)
+					(xy -0.9143 0.8837) (xy -0.7794 0.9252) (xy -0.6365 0.96) (xy -0.4863 0.9879) (xy -0.3296 1.0082)
+					(xy -0.1672 1.0208) (xy 0 1.0251) (xy 0.0811 1.024)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.5404 -0.5835) (xy 1.0088 -0.4537)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 0.9282 1.3094) (xy 0.6429 1.3705) (xy 0.3292 1.4042) (xy 0 1.4042)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 0.9282 -0.9143) (xy 0.6429 -0.9753) (xy 0.3292 -1.0091) (xy 0 -1.0091)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 0.9282 -1.4035) (xy 0.6429 -1.4646) (xy 0.3292 -1.4983) (xy 0 -1.4983)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 1.0088 -0.4537) (xy 1.2892 -0.3424) (xy 1.498 -0.1849) (xy 1.5879 0)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 1.6861 1.0508) (xy 1.4704 1.16) (xy 1.2134 1.2483) (xy 0.9282 1.3094)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 1.6861 -0.6557) (xy 1.4704 -0.7649) (xy 1.2134 -0.8532) (xy 0.9282 -0.9143)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 1.6861 -1.1449) (xy 1.4704 -1.2541) (xy 1.2134 -1.3424) (xy 0.9282 -1.4035)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 2.3845 0.1976) (xy 2.3845 0.5308) (xy 2.1176 0.8324) (xy 1.6861 1.0508)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 2.3845 0.1976) (xy 2.3845 -0.1356) (xy 2.1176 -0.4373) (xy 1.6861 -0.6557)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.3845 -0.2917) (xy 2.3845 0.1976)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(bezier
+				(pts
+					(xy 2.3845 -0.2917) (xy 2.3845 -0.6249) (xy 2.1176 -0.9265) (xy 1.6861 -1.1449)
+				)
+				(stroke
+					(width 0.1524)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Washer_1_1"
+			(polyline
+				(pts
+					(xy -0.0309 1.4041) (xy 0.0001 1.404) (xy 0.1228 1.4025) (xy 0.2439 1.3979) (xy 0.3633 1.3902)
+					(xy 0.4807 1.3797) (xy 0.596 1.3662) (xy 0.7092 1.35) (xy 0.82 1.3311) (xy 0.9282 1.3095) (xy 1.0339 1.2853)
+					(xy 1.1366 1.2587) (xy 1.2364 1.2297) (xy 1.3331 1.1983) (xy 1.4265 1.1647) (xy 1.5165 1.1289)
+					(xy 1.603 1.091) (xy 1.6858 1.0511) (xy 1.7648 1.0092) (xy 1.8397 0.9654) (xy 1.9105 0.9198) (xy 1.977 0.8724)
+					(xy 2.0391 0.8235) (xy 2.0965 0.7729) (xy 2.1492 0.7208) (xy 2.197 0.6673) (xy 2.2397 0.6125) (xy 2.2772 0.5564)
+					(xy 2.294 0.5279) (xy 2.3094 0.4991) (xy 2.3234 0.47) (xy 2.336 0.4407) (xy 2.3472 0.4111) (xy 2.357 0.3812)
+					(xy 2.3653 0.3511) (xy 2.3722 0.3208) (xy 2.3775 0.2903) (xy 2.3814 0.2595) (xy 2.3837 0.2285)
+					(xy 2.3845 0.1974) (xy 2.3845 -0.2915) (xy 2.3837 -0.3226) (xy 2.3814 -0.3535) (xy 2.3775 -0.3843)
+					(xy 2.3722 -0.4148) (xy 2.3653 -0.4451) (xy 2.357 -0.4752) (xy 2.3472 -0.505) (xy 2.336 -0.5346)
+					(xy 2.3094 -0.593) (xy 2.2772 -0.6503) (xy 2.2397 -0.7063) (xy 2.197 -0.7611) (xy 2.1492 -0.8146)
+					(xy 2.0965 -0.8666) (xy 2.0391 -0.9171) (xy 1.977 -0.9661) (xy 1.9105 -1.0134) (xy 1.8397 -1.0589)
+					(xy 1.7648 -1.1027) (xy 1.6858 -1.1446) (xy 1.603 -1.1846) (xy 1.5165 -1.2226) (xy 1.4265 -1.2584)
+					(xy 1.3331 -1.2921) (xy 1.2364 -1.3236) (xy 1.1366 -1.3527) (xy 1.0339 -1.3794) (xy 0.9282 -1.4035)
+					(xy 0.82 -1.4251) (xy 0.7092 -1.4441) (xy 0.596 -1.4603) (xy 0.4807 -1.4737) (xy 0.3633 -1.4843)
+					(xy 0.2439 -1.4919) (xy 0.1228 -1.4965) (xy 0.0001 -1.4981) (xy -0.1226 -1.4965) (xy -0.2437 -1.4919)
+					(xy -0.363 -1.4842) (xy -0.4804 -1.4736) (xy -0.5958 -1.4601) (xy -0.709 -1.4439) (xy -0.8198 -1.4249)
+					(xy -0.9281 -1.4033) (xy -1.0337 -1.3791) (xy -1.1365 -1.3525) (xy -1.2364 -1.3234) (xy -1.3332 -1.292)
+					(xy -1.4267 -1.2584) (xy -1.5168 -1.2226) (xy -1.6033 -1.1846) (xy -1.6861 -1.1447) (xy -1.7651 -1.1028)
+					(xy -1.8401 -1.059) (xy -1.9109 -1.0134) (xy -1.9774 -0.9661) (xy -2.0394 -0.9171) (xy -2.0968 -0.8666)
+					(xy -2.1495 -0.8146) (xy -2.1973 -0.7611) (xy -2.24 -0.7063) (xy -2.2775 -0.6503) (xy -2.3096 -0.593)
+					(xy -2.3363 -0.5346) (xy -2.3572 -0.4752) (xy -2.3724 -0.4148) (xy -2.3816 -0.3535) (xy -2.3847 -0.2915)
+					(xy -2.3847 0) (xy -1.5879 0) (xy -1.5487 -0.068) (xy -1.4989 -0.1333) (xy -1.4391 -0.1955) (xy -1.3698 -0.2545)
+					(xy -1.2915 -0.31) (xy -1.2049 -0.3619) (xy -1.1105 -0.4098) (xy -1.0087 -0.4537) (xy -0.9003 -0.4932)
+					(xy -0.7857 -0.5281) (xy -0.6655 -0.5583) (xy -0.5403 -0.5835) (xy -0.4105 -0.6035) (xy -0.2768 -0.618)
+					(xy -0.1398 -0.6269) (xy 0.0001 -0.6299) (xy 0.0704 -0.6292) (xy 0.14 -0.6269) (xy 0.2088 -0.6232)
+					(xy 0.2769 -0.618) (xy 0.3442 -0.6114) (xy 0.4105 -0.6034) (xy 0.4758 -0.5941) (xy 0.5402 -0.5834)
+					(xy 0.6034 -0.5715) (xy 0.6654 -0.5583) (xy 0.7262 -0.5438) (xy 0.7857 -0.5281) (xy 0.8438 -0.5112)
+					(xy 0.9004 -0.4932) (xy 0.9554 -0.474) (xy 1.0089 -0.4537) (xy 1.0606 -0.4323) (xy 1.1106 -0.4099)
+					(xy 1.1587 -0.3864) (xy 1.205 -0.3619) (xy 1.2493 -0.3364) (xy 1.2915 -0.31) (xy 1.3317 -0.2827)
+					(xy 1.3697 -0.2545) (xy 1.4055 -0.2254) (xy 1.439 -0.1955) (xy 1.4701 -0.1648) (xy 1.4987 -0.1333)
+					(xy 1.5249 -0.101) (xy 1.5485 -0.068) (xy 1.5694 -0.0344) (xy 1.5876 0) (xy 1.5485 0.068) (xy 1.4987 0.1333)
+					(xy 1.4389 0.1955) (xy 1.3696 0.2545) (xy 1.2914 0.31) (xy 1.2048 0.3619) (xy 1.1104 0.4098) (xy 1.0088 0.4537)
+					(xy 0.9004 0.4932) (xy 0.7858 0.5281) (xy 0.6657 0.5583) (xy 0.5405 0.5835) (xy 0.4107 0.6035)
+					(xy 0.2771 0.618) (xy 0.14 0.6269) (xy 0.0001 0.6299) (xy -0.1398 0.6269) (xy -0.2768 0.618) (xy -0.4105 0.6035)
+					(xy -0.5403 0.5835) (xy -0.6655 0.5583) (xy -0.7857 0.5281) (xy -0.9003 0.4932) (xy -1.0087 0.4537)
+					(xy -1.1105 0.4098) (xy -1.1586 0.3863) (xy -1.2049 0.3619) (xy -1.2492 0.3364) (xy -1.2915 0.31)
+					(xy -1.3317 0.2827) (xy -1.3698 0.2545) (xy -1.4056 0.2254) (xy -1.4391 0.1955) (xy -1.4702 0.1648)
+					(xy -1.4989 0.1333) (xy -1.5251 0.101) (xy -1.5487 0.068) (xy -1.5696 0.0343) (xy -1.5879 0) (xy -2.3847 0)
+					(xy -2.3847 0.1974) (xy -2.3817 0.2585) (xy -2.3728 0.3189) (xy -2.3581 0.3784) (xy -2.3378 0.4369)
+					(xy -2.3119 0.4945) (xy -2.2808 0.5509) (xy -2.2444 0.6063) (xy -2.203 0.6604) (xy -2.1055 0.7646)
+					(xy -1.9895 0.8631) (xy -1.8561 0.9553) (xy -1.7065 1.0405) (xy -1.5418 1.1183) (xy -1.3631 1.188)
+					(xy -1.1716 1.249) (xy -0.9684 1.3008) (xy -0.7547 1.3428) (xy -0.5316 1.3744) (xy -0.3003 1.395)
+					(xy -0.0619 1.404) (xy -0.0464 1.4042) (xy -0.0309 1.4041)
+				)
+				(stroke
+					(width -0.0001)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)

@@ -31,7 +31,7 @@
 				)
 			)
 		)
-		(property "Footprint" "GlobalLib_ICs:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm_ThermalVias"
+		(property "Footprint" "GlobalLib_ICs:SOIC-16W_7.5x10.3mm_P1.27mm"
 			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1111,7 +1111,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at -19.812 15.24 0)
+			(at -19.812 16.764 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1121,7 +1121,7 @@
 			)
 		)
 		(property "Value" "ESP32‑C6 XIAO"
-			(at 0.508 -3.556 0)
+			(at -13.208 14.986 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1299,7 +1299,7 @@
 		)
 		(symbol "ESP32‑C6 XIAO_1_1"
 			(pin passive line
-				(at -22.86 5.08 0)
+				(at -22.86 7.62 0)
 				(length 2.54)
 				(name "D0"
 					(effects
@@ -1317,7 +1317,7 @@
 				)
 			)
 			(pin passive line
-				(at -22.86 1.27 0)
+				(at -22.86 3.81 0)
 				(length 2.54)
 				(name "D1"
 					(effects
@@ -1335,7 +1335,7 @@
 				)
 			)
 			(pin passive line
-				(at -22.86 -2.54 0)
+				(at -22.86 0 0)
 				(length 2.54)
 				(name "D2"
 					(effects
@@ -1353,7 +1353,7 @@
 				)
 			)
 			(pin passive line
-				(at -22.86 -6.35 0)
+				(at -22.86 -3.81 0)
 				(length 2.54)
 				(name "D3"
 					(effects
@@ -1371,7 +1371,7 @@
 				)
 			)
 			(pin passive line
-				(at -22.86 -10.16 0)
+				(at -22.86 -7.62 0)
 				(length 2.54)
 				(name "D4"
 					(effects
@@ -1389,7 +1389,7 @@
 				)
 			)
 			(pin passive line
-				(at -22.86 -13.97 0)
+				(at -22.86 -11.43 0)
 				(length 2.54)
 				(name "D5"
 					(effects
@@ -1407,7 +1407,7 @@
 				)
 			)
 			(pin passive line
-				(at -22.86 -17.78 0)
+				(at -22.86 -15.24 0)
 				(length 2.54)
 				(name "D6"
 					(effects
@@ -1425,7 +1425,7 @@
 				)
 			)
 			(pin passive line
-				(at 22.86 -17.78 180)
+				(at -22.86 -19.05 0)
 				(length 2.54)
 				(name "D7"
 					(effects
@@ -1443,7 +1443,7 @@
 				)
 			)
 			(pin passive line
-				(at 22.86 -13.97 180)
+				(at 22.86 -19.05 180)
 				(length 2.54)
 				(name "D8"
 					(effects
@@ -1461,7 +1461,7 @@
 				)
 			)
 			(pin passive line
-				(at 22.86 -10.16 180)
+				(at 22.86 -15.24 180)
 				(length 2.54)
 				(name "D9"
 					(effects
@@ -1479,7 +1479,7 @@
 				)
 			)
 			(pin passive line
-				(at 22.86 -6.35 180)
+				(at 22.86 -11.43 180)
 				(length 2.54)
 				(name "D10"
 					(effects
@@ -1496,8 +1496,8 @@
 					)
 				)
 			)
-			(pin passive line
-				(at 22.86 -2.54 180)
+			(pin power_out line
+				(at 11.43 16.51 270)
 				(length 2.54)
 				(name "3V3_OUT"
 					(effects
@@ -1514,8 +1514,8 @@
 					)
 				)
 			)
-			(pin passive line
-				(at 22.86 1.27 180)
+			(pin power_in line
+				(at -5.08 -24.13 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -1532,8 +1532,8 @@
 					)
 				)
 			)
-			(pin passive line
-				(at 22.86 5.08 180)
+			(pin power_in line
+				(at -1.27 16.51 270)
 				(length 2.54)
 				(name "VBUS"
 					(effects
@@ -1551,7 +1551,7 @@
 				)
 			)
 			(pin passive line
-				(at -15.24 16.51 270)
+				(at 22.86 5.08 180)
 				(length 2.54)
 				(name "MTDI"
 					(effects
@@ -1569,7 +1569,7 @@
 				)
 			)
 			(pin passive line
-				(at -11.43 16.51 270)
+				(at 22.86 1.27 180)
 				(length 2.54)
 				(name "MTDO"
 					(effects
@@ -1587,7 +1587,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 16.51 270)
+				(at -22.86 11.43 0)
 				(length 2.54)
 				(name "EN"
 					(effects
@@ -1604,8 +1604,8 @@
 					)
 				)
 			)
-			(pin passive line
-				(at -3.81 16.51 270)
+			(pin power_in line
+				(at 5.08 -24.13 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -1623,7 +1623,7 @@
 				)
 			)
 			(pin passive line
-				(at 0 16.51 270)
+				(at 22.86 -2.54 180)
 				(length 2.54)
 				(name "MTMS"
 					(effects
@@ -1641,7 +1641,7 @@
 				)
 			)
 			(pin passive line
-				(at 3.81 16.51 270)
+				(at 22.86 -6.35 180)
 				(length 2.54)
 				(name "MTCK"
 					(effects
@@ -1659,7 +1659,7 @@
 				)
 			)
 			(pin passive line
-				(at 7.62 16.51 270)
+				(at 22.86 10.16 180)
 				(length 2.54)
 				(name "BOOT"
 					(effects
@@ -1676,8 +1676,8 @@
 					)
 				)
 			)
-			(pin passive line
-				(at 11.43 16.51 270)
+			(pin power_out line
+				(at 7.62 16.51 270)
 				(length 2.54)
 				(name "3V3_OUT"
 					(effects
@@ -1695,7 +1695,7 @@
 				)
 			)
 			(pin passive line
-				(at -3.81 -24.13 90)
+				(at 2.54 16.51 270)
 				(length 2.54)
 				(name "VBAT"
 					(effects
@@ -1712,8 +1712,8 @@
 					)
 				)
 			)
-			(pin passive line
-				(at 1.27 -24.13 90)
+			(pin power_in line
+				(at 0 -24.13 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -9600,6 +9600,332 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "TPS25221DRVR"
+		(pin_names
+			(offset 0.127)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -7.112 11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS25221DRVR"
+			(at -0.508 9.144 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "GlobalLib_ICs:TPS25221DRV_WSON-6_2x2mm_P0.65mm_EP1x1.6mm"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Circuitos integrados de interruptor de alimentaci&oacute;n - Distribuci&oacute;n de alimentaci&oacute;n 0.275-2.7A adj. ILIM IT 2.5-5.5V 70mohm A 595-TPS25221DRVT"
+			(at 0 -7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 -8.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TPS25221DRVR"
+			(at 0 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "Mouser"
+			(at 0 -11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "595-TPS26600RHFR "
+			(at 0 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPS PN" ""
+			(at 0 -13.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FARNELL" ""
+			(at 0 -15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MOUSER" "595-TPS26600RHFR "
+			(at 0 -16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIGIKEY" ""
+			(at 0 -17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "WSON-6"
+			(at 0 -19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "NoMounted" ""
+			(at 0 -20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Notes" ""
+			(at 0 -21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TPS25221DRVR_0_1"
+			(rectangle
+				(start -7.62 7.62)
+				(end 7.62 -7.62)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "TPS25221DRVR_1_1"
+			(pin output line
+				(at 10.16 5.08 180)
+				(length 2.54)
+				(name "OUT"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 10.16 0 180)
+				(length 2.54)
+				(name "ILIM"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin open_collector line
+				(at -10.16 -5.08 0)
+				(length 2.54)
+				(name "~{FAULT}"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 -1.27 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 10.16 -5.08 180)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -10.16 5.08 0)
+				(length 2.54)
+				(name "IN"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -10.16 90)
+				(length 2.54)
+				(name "EP_GND"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "TPS26600RHFR"
 		(pin_names
 			(offset 0.127)
@@ -10891,7 +11217,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "GlobalLib_ICs:Traco_TSR_1SM_SMD-6_P2.54mm_8164"
 			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
