@@ -7,7 +7,7 @@
 	(property "Reference" "REF**"
 		(at -8.23 -8.95 0)
 		(layer "F.SilkS")
-		(uuid "23df0bbd-388c-48e9-a974-30ce612efd9a")
+		(uuid "e4257f76-1672-4eb0-81fe-cda167894bba")
 		(effects
 			(font
 				(size 1 1)
@@ -18,7 +18,7 @@
 	(property "Value" "MSAS-05PFFR-SF7003"
 		(at 0 8 0)
 		(layer "F.Fab")
-		(uuid "abd1f42a-f2d9-4817-869f-0c272d230697")
+		(uuid "daa39125-dff5-4ec5-a953-36b91e1f4071")
 		(effects
 			(font
 				(size 1 1)
@@ -30,7 +30,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "cd59ead8-73b0-4f22-981d-fc91cc7aa871")
+		(uuid "14a15e3f-11c6-4a50-a001-0981e05b1737")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41,7 +41,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "53199a2e-c7d3-479a-b5a7-6f1a8b605b29")
+		(uuid "242bef05-f571-4e06-9784-8d4d368bbced")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -58,7 +58,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "37cf7114-ccc0-494f-8d8c-2374668a0fee")
+		(uuid "9c0af7ac-629e-4a4c-bdd8-bf1fc1f9255e")
 	)
 	(fp_line
 		(start -10.5 3.8)
@@ -68,7 +68,7 @@
 			(type solid)
 		)
 		(layer "Dwgs.User")
-		(uuid "6e417b1e-329d-4695-bdb2-d230dc2e06a8")
+		(uuid "5869a469-5575-4a36-b0fa-05e241723625")
 	)
 	(fp_line
 		(start -10.5 5.8)
@@ -78,7 +78,7 @@
 			(type solid)
 		)
 		(layer "Dwgs.User")
-		(uuid "260fe1cc-bc37-439e-8919-5b4ed54ab87f")
+		(uuid "21866149-ccec-4320-875f-8328a4e375aa")
 	)
 	(fp_rect
 		(start -10.25 -7.75)
@@ -89,12 +89,12 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "ba93256b-cdc4-4842-a425-bf12c1ddbd35")
+		(uuid "2d76a1e1-8dba-46ba-a991-d80c29ecd36c")
 	)
 	(fp_text user "PCB EDGE"
 		(at 0 3.1 0)
 		(layer "Dwgs.User")
-		(uuid "13a8cdec-b64a-4033-ab60-bb2bb932e8fe")
+		(uuid "39babed9-f34f-4214-a7e4-2831c765cb54")
 		(effects
 			(font
 				(size 1 1)
@@ -105,7 +105,7 @@
 	(fp_text user "PANEL INNER SIDE"
 		(at 0 6.5 0)
 		(layer "Dwgs.User")
-		(uuid "5c77c303-809b-4728-a29b-58035e43543d")
+		(uuid "a9763832-7841-43d1-8626-9ffb3c69f337")
 		(effects
 			(font
 				(size 1 1)
@@ -118,28 +118,28 @@
 		(size 2.05 2.05)
 		(drill 2.05)
 		(layers "*.Cu" "*.Mask")
-		(uuid "663249e9-ab69-42c8-b4a9-db31c01aa314")
+		(uuid "c7e540a4-b017-4519-9fcc-6081bd5daa89")
 	)
 	(pad "" np_thru_hole circle
 		(at -7.5 0)
 		(size 2.8 2.8)
 		(drill 2.8)
 		(layers "*.Cu" "*.Mask")
-		(uuid "5e649e23-a37b-4e08-b710-f117104367ea")
+		(uuid "56c5e284-27e4-4f7f-bdf0-5d6c1b724df3")
 	)
 	(pad "" np_thru_hole circle
 		(at 7.5 -4)
 		(size 2.05 2.05)
 		(drill 2.05)
 		(layers "*.Cu" "*.Mask")
-		(uuid "d4a58e56-b9a7-4100-954a-d97df28b06d4")
+		(uuid "252451ba-be97-48dd-8391-fbe9b00d1ace")
 	)
 	(pad "" np_thru_hole circle
 		(at 7.5 0)
 		(size 2.8 2.8)
 		(drill 2.8)
 		(layers "*.Cu" "*.Mask")
-		(uuid "adc3da94-6d40-4f59-95cb-f03e606cceaa")
+		(uuid "726fcafb-2643-42a0-a7d4-cd195d405d2f")
 	)
 	(pad "1" thru_hole rect
 		(at -1.77 -5.75)
@@ -147,7 +147,7 @@
 		(drill 1.3)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "9afb638d-fedc-4405-ad7e-164f27fd009d")
+		(uuid "f40037aa-521f-4fb2-bea0-125e4e515708")
 	)
 	(pad "2" thru_hole circle
 		(at 1.77 -5.75)
@@ -155,7 +155,7 @@
 		(drill 1.3)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "cb04e02a-9876-4021-a80f-ebe63173b23d")
+		(uuid "8d9a757a-14c6-408b-906f-6c6d3dc5b027")
 	)
 	(pad "3" thru_hole circle
 		(at 1.77 -2.23)
@@ -163,7 +163,7 @@
 		(drill 1.3)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "1fb9c507-17c7-4705-b581-c5a61751da29")
+		(uuid "d2cebabb-5e32-45a3-ab5b-da6a79d71c0e")
 	)
 	(pad "4" thru_hole circle
 		(at -1.77 -2.23)
@@ -171,7 +171,7 @@
 		(drill 1.3)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "ac3043cf-f30b-4611-885a-111c840a16af")
+		(uuid "b7f752de-8e8c-4c41-aa5c-61cb9d129ca4")
 	)
 	(pad "5" thru_hole circle
 		(at 0 -4)
@@ -179,7 +179,7 @@
 		(drill 1.3)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "8d8eb075-c174-4be0-84bb-c66788761b53")
+		(uuid "be7171c3-4b90-4505-ba11-827544d832c5")
 	)
 	(pad "SH" thru_hole circle
 		(at 0 0)
@@ -187,7 +187,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "e9ee2acb-2a2a-4881-ad35-1abbdf97f8ee")
+		(uuid "0a51553d-869c-482f-a53b-5ab331c2face")
 	)
 	(embedded_fonts no)
 	(model "${MPS_KICAD_LIBS}/3D_Model/GlobalLib_Connectors/msas-05pffr-sf7003_sw0001.stp"

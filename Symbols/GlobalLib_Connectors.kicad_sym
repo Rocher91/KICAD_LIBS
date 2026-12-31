@@ -4200,8 +4200,8 @@
 		)
 		(symbol "MSAS-05PMMR-SF7003_0_1"
 			(rectangle
-				(start -2.54 8.89)
-				(end 2.54 -3.81)
+				(start -3.81 7.62)
+				(end 5.715 -7.62)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -4210,149 +4210,112 @@
 					(type background)
 				)
 			)
-			(circle
-				(center -1.27 7.62)
-				(radius 0.508)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center -1.27 5.08)
-				(radius 0.508)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center -1.27 2.54)
-				(radius 0.508)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center -1.27 0)
-				(radius 0.508)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center -1.27 -2.54)
-				(radius 0.508)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 		)
 		(symbol "MSAS-05PMMR-SF7003_1_1"
 			(pin passive line
-				(at -7.62 7.62 0)
+				(at -8.89 6.35 0)
 				(length 5.08)
-				(name ""
+				(name "P1"
 					(effects
 						(font
-							(size 1.27 1.27)
+							(size 1.016 1.016)
 						)
 					)
 				)
 				(number "1"
 					(effects
 						(font
-							(size 1.27 1.27)
+							(size 1.016 1.016)
 						)
 					)
 				)
 			)
 			(pin passive line
-				(at -7.62 5.08 0)
+				(at -8.89 3.81 0)
 				(length 5.08)
-				(name ""
+				(name "P2"
 					(effects
 						(font
-							(size 1.27 1.27)
+							(size 1.016 1.016)
 						)
 					)
 				)
 				(number "2"
 					(effects
 						(font
-							(size 1.27 1.27)
+							(size 1.016 1.016)
 						)
 					)
 				)
 			)
 			(pin passive line
-				(at -7.62 2.54 0)
+				(at -8.89 1.27 0)
 				(length 5.08)
-				(name ""
+				(name "P3"
 					(effects
 						(font
-							(size 1.27 1.27)
+							(size 1.016 1.016)
 						)
 					)
 				)
 				(number "3"
 					(effects
 						(font
-							(size 1.27 1.27)
+							(size 1.016 1.016)
 						)
 					)
 				)
 			)
 			(pin passive line
-				(at -7.62 0 0)
+				(at -8.89 -1.27 0)
 				(length 5.08)
-				(name ""
+				(name "P4"
 					(effects
 						(font
-							(size 1.27 1.27)
+							(size 1.016 1.016)
 						)
 					)
 				)
 				(number "4"
 					(effects
 						(font
-							(size 1.27 1.27)
+							(size 1.016 1.016)
 						)
 					)
 				)
 			)
 			(pin passive line
-				(at -7.62 -2.54 0)
+				(at -8.89 -3.81 0)
 				(length 5.08)
-				(name ""
+				(name "P5"
 					(effects
 						(font
-							(size 1.27 1.27)
+							(size 1.016 1.016)
 						)
 					)
 				)
 				(number "5"
 					(effects
 						(font
-							(size 1.27 1.27)
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -8.89 -6.35 0)
+				(length 5.08)
+				(name "SH/AUX"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "SH"
+					(effects
+						(font
+							(size 1.016 1.016)
 						)
 					)
 				)
