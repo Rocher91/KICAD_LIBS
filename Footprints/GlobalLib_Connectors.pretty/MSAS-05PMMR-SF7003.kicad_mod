@@ -1,0 +1,363 @@
+(footprint "MSAS-05PMMR-SF7003"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Amphenol LTW shielded M12 A-code male 5-pin 90-degree THT receptacle; drawing MSAS-XXPMMR-SF7003 rev I (2025-10-27), 5P")
+	(tags "M12 A-code male shield chassis right angle THT Amphenol LTW")
+	(property "Reference" "REF**"
+		(at 0 -5 0)
+		(layer "F.SilkS")
+		(uuid "4140528d-720b-4070-be6e-f32e95b65706")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MSAS-05PMMR-SF7003"
+		(at 0 24.7 0)
+		(layer "F.Fab")
+		(uuid "aed2cd62-2f12-47db-93b3-e36eb58b6b35")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3c9fcd66-7004-4628-8a82-67b77528cd8f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a6c67efc-bc6f-4928-88ce-17193be5357f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -9.85 -3.55)
+		(end -9.85 6.65)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "11e62a16-fe5d-49a8-a5a5-0f08cdf57e0a")
+	)
+	(fp_line
+		(start -9.85 -3.55)
+		(end 9.85 -3.55)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eced3169-2b6e-4688-9120-4db018a11583")
+	)
+	(fp_line
+		(start -9.85 6.65)
+		(end -8.4 6.65)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9e2bf67e-7ac5-4363-964c-8c441571ecc4")
+	)
+	(fp_line
+		(start 2.65 -3.05)
+		(end 3.55 -3.05)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8eed27eb-cb62-40fe-9574-1c18714779f3")
+	)
+	(fp_line
+		(start 3.55 -3.05)
+		(end 3.55 -2.15)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f23a3324-b973-4df8-aeaa-226692a319e4")
+	)
+	(fp_line
+		(start 9.85 -3.55)
+		(end 9.85 6.65)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b2135671-7c2b-4e6f-bd1c-018783f71a41")
+	)
+	(fp_line
+		(start 9.85 6.65)
+		(end 8.4 6.65)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "23e4cbc1-1f52-44d7-9629-9a989e1e72bb")
+	)
+	(fp_line
+		(start -12 7.8)
+		(end 12 7.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "84b0b8a7-dd60-4691-9186-79f3ff06964f")
+	)
+	(fp_line
+		(start -12 9.8)
+		(end 12 9.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "89a5bc34-43f9-47b2-b2c1-0d9040cd870e")
+	)
+	(fp_rect
+		(start -10.2 -3.9)
+		(end 10.2 23.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2ae38e47-ab1d-4fba-accd-fcbec5c0c55c")
+	)
+	(fp_line
+		(start -6 8.53)
+		(end -6 10.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "313d8f1f-c057-41cb-8992-9d198defe63d")
+	)
+	(fp_line
+		(start 6 8.53)
+		(end 6 10.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "39b2c959-b7f1-46dd-893a-22cd1f10ac44")
+	)
+	(fp_rect
+		(start -9.65 -3.37)
+		(end 9.65 6.53)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "69703637-bb2b-4047-9ff0-4deb34925220")
+	)
+	(fp_rect
+		(start -8.5 10.5)
+		(end 8.5 12.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "29168969-8234-4ded-ae5f-c031dc19b898")
+	)
+	(fp_rect
+		(start -8.1 6.53)
+		(end 8.1 8.53)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "81b4bcdc-429a-4c12-a5e2-2d21293560eb")
+	)
+	(fp_rect
+		(start -6 12.3)
+		(end 6 22.73)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f284a57e-a85c-4981-a608-c2670411a558")
+	)
+	(fp_text user "SH"
+		(at 0 5.65 0)
+		(layer "F.SilkS")
+		(uuid "b9eb7196-426d-4c78-abe0-64be48c82876")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "PCB EDGE"
+		(at 16.1 7.8 0)
+		(layer "Dwgs.User")
+		(uuid "cbaa3f54-2f92-40c9-b153-06db8b5177e6")
+		(effects
+			(font
+				(size 0.85 0.85)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "PANEL INNER"
+		(at 16.7 9.8 0)
+		(layer "Dwgs.User")
+		(uuid "917ee1e3-7418-4e35-ac75-db42cb7e5cc3")
+		(effects
+			(font
+				(size 0.85 0.85)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 17 0)
+		(layer "F.Fab")
+		(uuid "6572fce5-479f-4315-a2c9-9b2216f1e9a5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "MATING FACE"
+		(at 0 21.3 0)
+		(layer "F.Fab")
+		(uuid "55374e42-f639-495f-a7c7-21e15c9cc176")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -7.5 0)
+		(size 2.05 2.05)
+		(drill 2.05)
+		(layers "*.Cu" "*.Mask")
+		(uuid "44419d78-f299-4a88-a1ff-24cfd81ff1fa")
+	)
+	(pad "" np_thru_hole circle
+		(at -7.5 4)
+		(size 2.8 2.8)
+		(drill 2.8)
+		(layers "*.Cu" "*.Mask")
+		(uuid "d5a45302-bf31-46ae-94a3-e93805e92ba7")
+	)
+	(pad "" np_thru_hole circle
+		(at 7.5 0)
+		(size 2.05 2.05)
+		(drill 2.05)
+		(layers "*.Cu" "*.Mask")
+		(uuid "0b89abd0-6c77-4017-9924-7ff76873bbb2")
+	)
+	(pad "" np_thru_hole circle
+		(at 7.5 4)
+		(size 2.8 2.8)
+		(drill 2.8)
+		(layers "*.Cu" "*.Mask")
+		(uuid "802ce882-eb53-451f-ae2f-f16bb8359609")
+	)
+	(pad "1" thru_hole roundrect
+		(at 1.77 -1.77)
+		(size 2 2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(uuid "39a3e1c6-6618-45c3-90ff-0994a62f7ef2")
+	)
+	(pad "2" thru_hole circle
+		(at -1.77 -1.77)
+		(size 2 2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0c3f811f-7086-4015-9d98-bb0cd8c3db74")
+	)
+	(pad "3" thru_hole circle
+		(at -1.77 1.77)
+		(size 2 2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1dfd6936-ac3d-4119-90ca-5ff0a7fca4ca")
+	)
+	(pad "4" thru_hole circle
+		(at 1.77 1.77)
+		(size 2 2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a9654b0b-7545-4eda-bb08-1929d90c5cef")
+	)
+	(pad "5" thru_hole circle
+		(at 0 0)
+		(size 2 2)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b9826059-fabf-4b11-8ff0-9b8d5ca6a891")
+	)
+	(pad "SH" thru_hole circle
+		(at 0 4)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c5c804da-fc29-4a5b-965d-da8ba75ccbf3")
+	)
+	(embedded_fonts no)
+	(model "/home/xavir/Documentos/HW/KICAD_LIBS/3D_Model/GlobalLib_Connectors/MSAS-05PMMR-SF7003-STP.stp"
+		(offset
+			(xyz 0 -22.5 10)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 90)
+		)
+	)
+)
